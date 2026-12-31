@@ -26,7 +26,7 @@ class ScriptLLM:
         self.calls.append(user)
         if self.fail:
             raise LLMError("down")
-        if "开场和收尾" in system:
+        if "结束语" in system:
             return {"intro": [{"speaker": "A", "text": "欢迎收听。"}],
                     "outro": [{"speaker": "A", "text": "下次再见。"}]}
         # long enough to pass length check for default sections
@@ -79,7 +79,7 @@ def test_build_script_rejects_bad_speaker_and_retries():
             self.n = 0
 
         def chat_json(self, system, user):
-            if "开场和收尾" in system:
+            if "结束语" in system:
                 return {"intro": [{"speaker": "A", "text": "欢迎收听。"}],
                         "outro": [{"speaker": "A", "text": "再见。"}]}
             self.n += 1
@@ -99,7 +99,7 @@ def test_intro_outro_failure_uses_template():
 
     class HalfFailLLM:
         def chat_json(self, system, user):
-            if "开场和收尾" in system:
+            if "结束语" in system:
                 return {"intro": [], "outro": []}
             return {"segments": [{"speaker": "A", "text": "据机器之心报道，" + "内容" * 150}]}
 

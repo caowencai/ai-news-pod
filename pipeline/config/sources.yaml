@@ -11,7 +11,7 @@ window:
   tolerance_minutes: 60
 
 tts:
-  voice_a: "zh-CN-YunxiNeural"
+  voice_a: "zh-CN-YunyangNeural"
   voice_b: "zh-CN-XiaoxiaoNeural"
   rate: "+5%"
   bitrate: "48k"

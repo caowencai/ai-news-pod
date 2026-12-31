@@ -48,7 +48,7 @@ def total_chars(script: EpisodeScript) -> int:
 def fallback_section_segments(section_name: str, host: str, items: list[SelectedItem]) -> list[Segment]:
     first = "A" if host in ("A", "dialogue") else "B"
     second = "B" if first == "A" else "A"
-    out: list[Segment] = [Segment(speaker=first, text=f"接下来是{section_name}。", section="")]
+    out: list[Segment] = [Segment(speaker=first, text=f"下面播报{section_name}。", section="")]
     for it in items:
         prefix = "此前我们报道过，"
         if it.is_followup:
@@ -57,7 +57,7 @@ def fallback_section_segments(section_name: str, host: str, items: list[Selected
             body = f"据{it.source_name}报道，{it.headline}。{it.facts}"
         out.append(Segment(speaker=first, text=sanitize_tts_text(body), section=""))
     if host == "dialogue" and len(out) > 2:
-        out.append(Segment(speaker=second, text="以上就是这一板块的主要内容。", section=""))
+        out.append(Segment(speaker=second, text="以上是本板块的主要内容。", section=""))
     return out
 
 
