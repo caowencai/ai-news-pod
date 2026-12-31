@@ -32,8 +32,8 @@ publish:
 sections:
   ai_tech:
     display_name: "AI 技术圈"
-    quota_min: 8
-    quota_max: 12
+    quota_min: 10
+    quota_max: 14
     target_minutes: 15
     host: "A"
     queries:
@@ -53,8 +53,8 @@ sections:
 
   funding:
     display_name: "国内 AI、AI4S、机器人与先进制造投融资"
-    quota_min: 8
-    quota_max: 12
+    quota_min: 10
+    quota_max: 14
     target_minutes: 15
     host: "B"
     queries:
@@ -73,8 +73,8 @@ sections:
 
   macro:
     display_name: "世界宏观与政治"
-    quota_min: 5
-    quota_max: 7
+    quota_min: 6
+    quota_max: 8
     target_minutes: 10
     host: "dialogue"
     queries:
@@ -90,8 +90,8 @@ sections:
 
   cn_finance:
     display_name: "国内金融板块"
-    quota_min: 5
-    quota_max: 8
+    quota_min: 6
+    quota_max: 9
     target_minutes: 8
     host: "B"
     queries:

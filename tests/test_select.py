@@ -57,6 +57,7 @@ def test_validate_funding_missing_amount_kept_with_null():
     assert len(out) == 1
     assert out[0].extra["amount"] is None
     assert out[0].url == "https://b.com/2"
+    assert "excerpt" in out[0].extra
 
 
 def test_validate_funding_missing_company_dropped():

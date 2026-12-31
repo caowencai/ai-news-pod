@@ -60,11 +60,11 @@ def validate_selected(section_id: str, raw: dict, items: list[Item],
             continue
         if event_key in seen_keys:
             continue
-        extra: dict = {}
+        extra: dict = {"excerpt": (cand.content or cand.snippet or "")[:600]}
         if section_id == "funding":
             raw_f = entry.get("funding") if isinstance(entry.get("funding"), dict) else {}
-            extra = {k: (raw_f.get(k) if raw_f.get(k) not in ("", "null", "未知", "未披露") else None)
-                     for k in FUNDING_KEYS}
+            extra.update({k: (raw_f.get(k) if raw_f.get(k) not in ("", "null", "未知", "未披露") else None)
+                          for k in FUNDING_KEYS})
             if not extra.get("company"):
                 continue
         source_name = str(entry.get("source_name") or cand.source).strip() or cand.source

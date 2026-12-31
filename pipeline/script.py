@@ -89,8 +89,9 @@ def _section_prompt(section_name: str, host: str, items: list[SelectedItem],
             e = it.extra
             extra = (f" | 公司={e.get('company')} 领域={e.get('field')} 轮次={e.get('round')}"
                      f" 金额={e.get('amount')} 投资方={e.get('investors')} 业务={e.get('what_they_do')}")
+        excerpt = (it.extra.get("excerpt") or "").replace("\n", " ")[:450]
         lines.append(f"- 标题：{it.headline}｜来源：{it.source_name}｜事实：{it.facts}"
-                     f"｜后续：{it.is_followup}{extra}")
+                     f"｜后续：{it.is_followup}{extra}｜素材：{excerpt}")
     return common + "\n" + instr, "\n".join(lines)
 
 

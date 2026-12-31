@@ -59,6 +59,7 @@ def test_build_script_orders_sections_and_skips_empty():
     assert script.sources[0]["url"] == "https://e.com/1"
     assert script.event_keys == ["某机器人公司完成A轮融资"]
     assert total_chars(script) > 100
+    assert any("素材" in c for c in llm.calls)
 
 
 def test_build_script_falls_back_on_llm_error():
