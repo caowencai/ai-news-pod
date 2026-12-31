@@ -39,7 +39,7 @@ sources.yaml(源/查询/配额)
 ## 本地试跑
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 cp .env.example .env   # 填入 DEEPSEEK_API_KEY
 .venv/bin/python -m pipeline.run --no-publish --date 2026-12-31 --slot am
 # 产物在 dist/：index.html 可直接用浏览器打开试听
