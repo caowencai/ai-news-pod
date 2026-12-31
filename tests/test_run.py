@@ -15,6 +15,7 @@ DATE, SLOT = "2026-12-31", "am"  # window: 2026-12-30 10:00..22:00 UTC (matches 
 def _cfg():
     cfg = load_config("pipeline/config/sources.yaml")
     cfg.publish["base_url"] = "https://example.github.io/pod"
+    cfg.itjuzi = {"enabled": False}
     return cfg
 
 

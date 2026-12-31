@@ -32,6 +32,7 @@ def load_config(path: str | Path = "pipeline/config/sources.yaml") -> AppConfig:
         tts=data["tts"],
         publish=data["publish"],
         sections=sections,
+        itjuzi=data.get("itjuzi", {}),
     )
 
 

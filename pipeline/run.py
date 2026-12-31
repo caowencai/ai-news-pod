@@ -12,6 +12,7 @@ from pathlib import Path
 
 from pipeline.config import CST, episode_id_for, load_config, window_for
 from pipeline.fetch import enrich_content, fetch_feed, fetch_section
+from pipeline.itjuzi import fetch_itjuzi
 from pipeline.llm import LLMClient, LLMError
 from pipeline.models import AppConfig, SelectedItem
 from pipeline.publish import (episode_to_dict, estimate_chapters, prune_episodes,
@@ -83,6 +84,18 @@ def run_pipeline(cfg: AppConfig, date: str, slot: str, out_dir: Path, work_dir: 
                 summary.append(f"- {sid}: 抓取失败 {exc}")
                 selected[sid] = []
                 continue
+            if sid == "funding" and cfg.itjuzi.get("enabled"):
+                try:
+                    jz = fetch_itjuzi(cfg.itjuzi, start, end, tol, log=log)
+                    if jz:
+                        from pipeline.dedup import dedup_items
+                        items = dedup_items(items + jz)
+                        summary.append(f"- funding: IT桔子补充 {len(jz)} 条")
+                    else:
+                        summary.append("- funding: IT桔子本次无新增/抓取失败")
+                except Exception as exc:  # noqa: BLE001
+                    log.warning("itjuzi failed: %s", exc)
+                    summary.append(f"- funding: IT桔子失败 {exc}")
             if enrich and items:
                 top = items[:10]
                 with ThreadPoolExecutor(max_workers=4) as pool:

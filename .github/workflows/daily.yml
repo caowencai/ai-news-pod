@@ -34,10 +34,12 @@ jobs:
           python-version: "3.12"
 
       - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg xvfb
 
       - name: Install pipeline
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
 
       - name: Configure git auth for gh-pages publish
         env:
@@ -51,7 +53,7 @@ jobs:
           ARGS=""
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
           if [ -n "${{ github.event.inputs.slot }}" ]; then ARGS="$ARGS --slot ${{ github.event.inputs.slot }}"; fi
-          python -m pipeline.run $ARGS
+          xvfb-run -a python -m pipeline.run $ARGS
 
       - name: Commit seen-state
         run: |

@@ -67,3 +67,4 @@ class AppConfig:
     tts: dict
     publish: dict
     sections: dict[str, SectionConfig]
+    itjuzi: dict = field(default_factory=dict)

@@ -19,6 +19,12 @@ tts:
   max_bytes: 20000000
   concurrency: 2
 
+itjuzi:
+  enabled: true
+  url: "https://www.itjuzi.com/investevent?location=in&located=%E5%9B%BD%E5%86%85&type=1"
+  industries: ["人工智能", "机器人", "具身智能", "医疗健康", "前沿科技"]
+  max_items: 50
+
 publish:
   base_url: "https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages"
   show_title: "AI 早晚报"
