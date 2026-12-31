@@ -77,19 +77,28 @@ def _parse_segments(raw: dict, key: str = "segments") -> list[Segment]:
     return segs
 
 
-def _section_prompt(section_name: str, host: str, items: list[SelectedItem],
-                    target_chars: int, prompts_dir: Path) -> tuple[str, str]:
+def _chunk_prompt(section_name: str, host: str, items: list[SelectedItem],
+                  group_index: int, group_count: int, prompts_dir: Path) -> tuple[str, str]:
     common = (prompts_dir / "script_common.md").read_text(encoding="utf-8")
     instr = (prompts_dir / "script_section.md").read_text(encoding="utf-8")
+    per_item = 250
+    target_chars = per_item * len(items)
     lines = [f"板块：{section_name}", f"host：{host}",
-             f"目标字数：约 {target_chars} 字（允许上下浮动 15%）", "", "条目："]
+             f"本次条目：{len(items)} 条；每条至少 {per_item} 字（每条 250-350 字为合格），"
+             f"本次合计约 {target_chars} 字"]
+    if group_index == 0:
+        lines.append("这是本板块第一组条目：先用一句自然的板块转场开场，再逐条播报。")
+    else:
+        lines.append(f"这是本板块第 {group_index + 1}/{group_count} 组条目：直接接续播报，不要再重复板块转场。")
+    lines.append("")
+    lines.append("条目：")
     for it in items:
         extra = ""
         if it.section == "funding":
             e = it.extra
             extra = (f" | 公司={e.get('company')} 领域={e.get('field')} 轮次={e.get('round')}"
                      f" 金额={e.get('amount')} 投资方={e.get('investors')} 业务={e.get('what_they_do')}")
-        excerpt = (it.extra.get("excerpt") or "").replace("\n", " ")[:450]
+        excerpt = (it.extra.get("excerpt") or "").replace("\n", " ")[:600]
         lines.append(f"- 标题：{it.headline}｜来源：{it.source_name}｜事实：{it.facts}"
                      f"｜后续：{it.is_followup}{extra}｜素材：{excerpt}")
     return common + "\n" + instr, "\n".join(lines)
@@ -98,25 +107,40 @@ def _section_prompt(section_name: str, host: str, items: list[SelectedItem],
 def _write_section(section_id: str, section_name: str, host: str,
                    items: list[SelectedItem], target_chars: int,
                    llm: LLMProtocol, prompts_dir: Path, log=log) -> list[Segment]:
-    system, user = _section_prompt(section_name, host, items, target_chars, prompts_dir)
-    for attempt in range(2):
-        try:
-            raw = llm.chat_json(system, user)
-            segs = _parse_segments(raw)
-            if estimate_chars(segs) < 0.35 * target_chars and attempt == 0:
-                log.warning("section %s script too short (%d < %d), retrying",
-                            section_id, estimate_chars(segs), target_chars)
-                continue
+    groups = [items[i:i + 4] for i in range(0, len(items), 4)]
+    all_segs: list[Segment] = []
+    for gi, group in enumerate(groups):
+        system, user = _chunk_prompt(section_name, host, group, gi, len(groups), prompts_dir)
+        group_target = 250 * len(group)
+        cur_user = user
+        added = False
+        for attempt in range(2):
+            try:
+                raw = llm.chat_json(system, cur_user)
+                segs = _parse_segments(raw)
+                got = estimate_chars(segs)
+                if got < 0.6 * group_target and attempt == 0:
+                    log.warning("section %s group %d script too short (%d < %d), retrying",
+                                section_id, gi + 1, got, group_target)
+                    cur_user = (user + f"\n\n注意：上一版只有 {got} 字，太少。请重写，"
+                                f"{len(group)} 条每条至少 250 字，充分利用'素材'中的事实、数字和背景"
+                                "展开讲清楚，不得编造素材之外的事实，也不要靠重复凑字数。")
+                    continue
+                for s in segs:
+                    s.section = section_id
+                all_segs.extend(segs)
+                added = True
+                break
+            except Exception as exc:  # noqa: BLE001
+                log.warning("section %s group %d attempt %d failed: %s",
+                            section_id, gi + 1, attempt + 1, exc)
+        if not added:
+            log.warning("section %s group %d falling back to template script", section_id, gi + 1)
+            segs = fallback_section_segments(section_name, host, group)
             for s in segs:
                 s.section = section_id
-            return segs
-        except Exception as exc:  # noqa: BLE001
-            log.warning("section %s script attempt %d failed: %s", section_id, attempt + 1, exc)
-    log.warning("section %s falling back to template script", section_id)
-    segs = fallback_section_segments(section_name, host, items)
-    for s in segs:
-        s.section = section_id
-    return segs
+            all_segs.extend(segs)
+    return all_segs
 
 
 def _intro_outro(date: str, slot: str, top_headlines: dict[str, str],
@@ -161,7 +185,7 @@ def build_script(episode_id: str, date: str, slot: str,
             continue
         sec = cfg.sections[sid]
         top_headlines[sec.display_name] = items[0].headline
-        target_chars = int(sec.target_minutes * 240)
+        target_chars = int(sec.target_minutes * 265)
         segments.extend(_write_section(sid, sec.display_name, sec.host, items,
                                        target_chars, llm, prompts_dir, log))
         for it in items:
