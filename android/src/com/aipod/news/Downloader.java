@@ -7,11 +7,14 @@ import java.io.InputStream;
 import java.net.HttpURLConnection;
 
 public class Downloader {
+    public static volatile String lastError = "";
+
     public interface Listener {
         void onProgress(int percent);
     }
 
     public static boolean download(String url, File target, Listener listener) {
+        lastError = "";
         if (target.exists() && target.length() > 0) return true;
         File dir = target.getParentFile();
         if (dir != null && !dir.exists()) dir.mkdirs();
@@ -31,6 +34,7 @@ public class Downloader {
                     append = false;
                     existing = 0;
                 } else {
+                    lastError = "HTTP " + code;
                     throw new IOException("HTTP " + code);
                 }
                 long total = c.getContentLengthLong();
@@ -62,6 +66,7 @@ public class Downloader {
                 if (listener != null) listener.onProgress(100);
                 return true;
             } catch (Exception e) {
+                lastError = e.getClass().getSimpleName() + ": " + e.getMessage();
                 if (attempt < 2) {
                     try {
                         Thread.sleep(1000L * (attempt + 1));

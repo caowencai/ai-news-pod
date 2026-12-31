@@ -60,6 +60,7 @@ public class PlayerService extends Service {
     private float speed = 1.0f;
     private boolean resumeOnFocus = false;
     private boolean foregroundStarted = false;
+    private String lastError = "";
     private boolean noisyRegistered = false;
 
     private final AudioManager.OnAudioFocusChangeListener focusListener =
@@ -236,6 +237,10 @@ public class PlayerService extends Service {
         return b.build();
     }
 
+    public String getLastError() {
+        return lastError;
+    }
+
     private void ensureForeground() {
         try {
             Notification n = buildNotification();
@@ -246,7 +251,8 @@ public class PlayerService extends Service {
                 NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
                 if (nm != null) nm.notify(NOTIF_ID, n);
             }
-        } catch (Exception ignored) {
+        } catch (Exception e) {
+            lastError = "通知服务失败: " + e.getClass().getSimpleName() + " " + e.getMessage();
         }
     }
 
@@ -320,11 +326,13 @@ public class PlayerService extends Service {
 
     private void applySpeed() {
         if (mp == null || Build.VERSION.SDK_INT < 23) return;
+        if (Math.abs(speed - 1.0f) < 0.001f) return;
         try {
             PlaybackParams params = mp.getPlaybackParams();
             params.setSpeed(speed);
             mp.setPlaybackParams(params);
-        } catch (Exception ignored) {
+        } catch (Exception e) {
+            lastError = "倍速设置失败: " + e.getMessage();
         }
     }
 
@@ -347,6 +355,7 @@ public class PlayerService extends Service {
         File f = FeedStore.audioFile(this, ep.id);
         if (!f.exists() || f.length() == 0) {
             releasePlayer();
+            lastError = "音频文件不存在: " + f.getAbsolutePath();
             state = State.ERROR;
             ensureForeground();
             notifyListeners();
@@ -371,6 +380,7 @@ public class PlayerService extends Service {
             }
         }
         index = idx;
+        lastError = "";
         state = State.PREPARING;
         requestFocus();
         if (session != null) session.setActive(true);
@@ -405,6 +415,7 @@ public class PlayerService extends Service {
                         updateSession();
                         notifyListeners();
                     } catch (Exception e) {
+                        lastError = "开播失败: " + e.getClass().getSimpleName() + " " + e.getMessage();
                         state = State.ERROR;
                         ensureForeground();
                         notifyListeners();
@@ -435,6 +446,8 @@ public class PlayerService extends Service {
                 @Override
                 public boolean onError(MediaPlayer m, int what, int extra) {
                     if (m == mp) {
+                        lastError = "播放器错误 what=" + what + " extra=" + extra
+                                + " size=" + f.length();
                         releasePlayer();
                         state = State.ERROR;
                         ensureForeground();
@@ -446,6 +459,7 @@ public class PlayerService extends Service {
             });
             player.prepareAsync();
         } catch (Exception e) {
+            lastError = "创建播放器失败: " + e.getClass().getSimpleName() + " " + e.getMessage();
             releasePlayer();
             state = State.ERROR;
             ensureForeground();

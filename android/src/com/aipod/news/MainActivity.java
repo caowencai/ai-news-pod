@@ -54,7 +54,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
     private final ExecutorService io = Executors.newSingleThreadExecutor();
     private final Handler ui = new Handler(Looper.getMainLooper());
 
-    private TextView tvStatus, tvLatestTitle, tvLatestMeta, tvTime, tvListHeader;
+    private TextView tvStatus, tvLatestTitle, tvLatestMeta, tvTime, tvListHeader, tvDebug;
     private Button btnPlay, btnToggle, btnPrev, btnNext, btnRewind, btnForward, btnRefresh, btnSettings;
     private SeekBar seekBar;
     private LinearLayout listContainer;
@@ -105,6 +105,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
         tvLatestMeta = findViewById(R.id.tvLatestMeta);
         tvTime = findViewById(R.id.tvTime);
         tvListHeader = findViewById(R.id.tvListHeader);
+        tvDebug = findViewById(R.id.tvDebug);
         btnPlay = findViewById(R.id.btnPlay);
         btnToggle = findViewById(R.id.btnToggle);
         btnPrev = findViewById(R.id.btnPrev);
@@ -314,9 +315,15 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             @Override
             public void run() {
                 boolean ok = false;
+                String lastErr = "";
+                String usedFrom = "";
+                File alt = new File(target.getPath() + ".alt");
+                if (alt.exists()) alt.delete();
+                int idxUrl = 0;
                 for (String url : urls) {
+                    idxUrl++;
                     if (ok) break;
-                    ok = Downloader.download(url, target, new Downloader.Listener() {
+                    boolean got = Downloader.download(url, target, new Downloader.Listener() {
                         @Override
                         public void onProgress(final int percent) {
                             ui.post(new Runnable() {
@@ -329,15 +336,45 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                             });
                         }
                     });
+                    if (!got) {
+                        lastErr = Downloader.lastError;
+                        continue;
+                    }
+                    long len = target.length();
+                    boolean sizeOk = ep.size <= 0
+                            || Math.abs(len - ep.size) <= Math.max(300000L, ep.size / 50);
+                    if (sizeOk) {
+                        ok = true;
+                        usedFrom = url;
+                        break;
+                    }
+                    // Cached mirror may serve an older version with the same path;
+                    // keep it as a fallback and try the next source for a size match.
+                    if (!alt.exists()) {
+                        target.renameTo(alt);
+                    } else {
+                        target.delete();
+                    }
+                    lastErr = "文件大小不符 " + len + "/" + ep.size;
+                }
+                if (!ok && alt.exists()) {
+                    target.delete();
+                    alt.renameTo(target);
+                    ok = true;
+                    usedFrom = urls.isEmpty() ? "" : urls.get(0) + " (大小不符，使用备用镜像文件)";
+                } else if (ok && alt.exists()) {
+                    alt.delete();
                 }
                 final boolean success = ok;
+                final String errText = lastErr;
+                final String srcText = usedFrom;
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
                         downloading = false;
                         downloadingId = null;
                         if (success) {
-                            tvStatus.setText("下载完成 · 来源：" + store.lastSource());
+                            tvStatus.setText("下载完成 · 来源：" + srcText);
                             if (playAfter) {
                                 playEpisode(ep, idx);
                             } else {
@@ -345,7 +382,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                                 updateUi();
                             }
                         } else {
-                            tvStatus.setText("下载失败：检查网络后点击播放重试");
+                            tvStatus.setText("下载失败：" + errText + "（点击播放重试）");
                             toast("下载失败");
                         }
                     }
@@ -480,7 +517,11 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             btnToggle.setText(getString(R.string.btn_play));
             tvTime.setText("00:00 / 00:00");
             seekBar.setProgress(0);
+            if (tvDebug != null) tvDebug.setText("诊断：服务未绑定");
             return;
+        }
+        if (service.getState() == PlayerService.State.ERROR) {
+            tvStatus.setText("播放失败：" + service.getLastError());
         }
         long pos = service.getPosition();
         long dur = service.getDuration();
@@ -495,6 +536,13 @@ public class MainActivity extends Activity implements PlayerService.Listener {
         if (st == PlayerService.State.PLAYING) btnToggle.setText(getString(R.string.btn_pause));
         else if (st == PlayerService.State.PREPARING) btnToggle.setText("准备中…");
         else btnToggle.setText(getString(R.string.btn_play));
+        if (tvDebug != null) {
+            Episode cur = service.getCurrent();
+            String err = service.getLastError();
+            tvDebug.setText("诊断：服务已绑定 · 状态=" + st + " · 源=" + store.lastSource()
+                    + (cur != null ? " · 文件=" + FeedStore.audioFile(this, cur.id).length() + "B" : "")
+                    + (err.isEmpty() ? "" : " · 错误=" + err));
+        }
     }
 
     private void showSettings() {
