@@ -1,0 +1,114 @@
+package com.aipod.news;
+
+import android.content.Context;
+
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class FeedStore {
+    private final Context ctx;
+    private final List<String> bases;
+    private String lastSource = "本地缓存";
+    private String currentBase;
+
+    public FeedStore(Context ctx, List<String> bases) {
+        this.ctx = ctx.getApplicationContext();
+        this.bases = bases;
+        this.currentBase = bases.isEmpty() ? "" : bases.get(0);
+    }
+
+    public String lastSource() {
+        return lastSource;
+    }
+
+    private File cacheFile() {
+        return new File(ctx.getFilesDir(), "episodes.json");
+    }
+
+    private static String readFile(File f) throws IOException {
+        FileInputStream in = new FileInputStream(f);
+        try {
+            ByteArrayOutputStream bos = new ByteArrayOutputStream();
+            byte[] buf = new byte[8192];
+            int n;
+            while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+            return new String(bos.toByteArray(), StandardCharsets.UTF_8);
+        } finally {
+            in.close();
+        }
+    }
+
+    public List<Episode> loadCached() {
+        try {
+            File f = cacheFile();
+            if (!f.exists()) return new ArrayList<Episode>();
+            return Episode.parseEpisodes(readFile(f));
+        } catch (Exception e) {
+            return new ArrayList<Episode>();
+        }
+    }
+
+    public List<Episode> refresh() throws IOException {
+        IOException last = null;
+        for (String base : bases) {
+            String b = base.trim();
+            if (b.isEmpty()) continue;
+            while (b.endsWith("/")) b = b.substring(0, b.length() - 1);
+            try {
+                String body = Http.getString(b + "/episodes.json", 15000);
+                List<Episode> eps = Episode.parseEpisodes(body);
+                File tmp = new File(ctx.getFilesDir(), "episodes.json.tmp");
+                FileOutputStream out = new FileOutputStream(tmp);
+                out.write(body.getBytes(StandardCharsets.UTF_8));
+                out.close();
+                File dst = cacheFile();
+                if (dst.exists()) dst.delete();
+                if (!tmp.renameTo(dst)) throw new IOException("cache write failed");
+                currentBase = b;
+                if (b.contains("jsdelivr")) lastSource = "jsDelivr";
+                else if (b.contains("raw.githubusercontent")) lastSource = "raw.githubusercontent";
+                else lastSource = "GitHub Pages";
+                return eps;
+            } catch (Exception e) {
+                last = (e instanceof IOException) ? (IOException) e : new IOException(e);
+            }
+        }
+        throw last != null ? last : new IOException("没有可用的订阅源地址");
+    }
+
+    public String audioUrl(String audioRel) {
+        String base = currentBase;
+        if (base == null || base.isEmpty()) base = bases.isEmpty() ? "" : bases.get(0);
+        while (base.endsWith("/")) base = base.substring(0, base.length() - 1);
+        String rel = audioRel;
+        while (rel.startsWith("/")) rel = rel.substring(1);
+        return base + "/" + rel;
+    }
+
+    public static File audioFile(Context ctx, String episodeId) {
+        File dir = ctx.getExternalFilesDir("episodes");
+        if (dir == null) dir = new File(ctx.getFilesDir(), "episodes");
+        if (!dir.exists()) dir.mkdirs();
+        return new File(dir, episodeId + ".mp3");
+    }
+
+    public static List<File> allDownloaded(Context ctx) {
+        File dir = ctx.getExternalFilesDir("episodes");
+        if (dir == null || !dir.exists()) return Collections.emptyList();
+        List<File> out = new ArrayList<File>();
+        File[] files = dir.listFiles();
+        if (files != null) {
+            for (File f : files) {
+                if (f.getName().endsWith(".mp3")) out.add(f);
+            }
+        }
+        return out;
+    }
+}

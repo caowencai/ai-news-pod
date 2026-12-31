@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI 早晚报</string>
+    <string name="show_title">AI 早晚报</string>
+    <string name="status_loading">准备中…</string>
+    <string name="btn_play">播放</string>
+    <string name="btn_pause">暂停</string>
+    <string name="btn_resume">继续播放</string>
+    <string name="btn_refresh">刷新</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_prev">上一集</string>
+    <string name="btn_next">下一集</string>
+    <string name="btn_rewind">后退15秒</string>
+    <string name="btn_forward">前进30秒</string>
+    <string name="no_episodes">暂无节目，请检查网络后点击刷新</string>
+    <string-array name="default_sources">
+        <item>https://OWNER.github.io/REPO</item>
+        <item>https://raw.githubusercontent.com/OWNER/REPO/gh-pages</item>
+        <item>https://cdn.jsdelivr.net/gh/OWNER/REPO@gh-pages</item>
+    </string-array>
+    <string-array name="speeds">
+        <item>0.9</item>
+        <item>1.0</item>
+        <item>1.1</item>
+        <item>1.25</item>
+    </string-array>
+</resources>
