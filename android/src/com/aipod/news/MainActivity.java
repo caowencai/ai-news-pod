@@ -464,7 +464,9 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             TextView t = row.findViewById(R.id.tvEpTitle);
             TextView m = row.findViewById(R.id.tvEpMeta);
             boolean isCur = cur != null && cur.id.equals(ep.id);
-            t.setText((isCur ? "▶ " : "") + ep.title);
+            row.setBackgroundResource(isCur ? R.drawable.bg_card_playing : R.drawable.bg_card);
+            row.findViewById(R.id.viewAccent).setVisibility(isCur ? View.VISIBLE : View.INVISIBLE);
+            t.setText(ep.title);
             File f = FeedStore.audioFile(this, ep.id);
             StringBuilder sb = new StringBuilder();
             sb.append(ep.date).append(" ").append(ep.slotLabel())
