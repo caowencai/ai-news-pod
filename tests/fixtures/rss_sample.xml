@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>机器之心</title>
+<item>
+  <title>国产大模型发布新版本</title>
+  <link>https://www.jiqizhixin.com/articles/1?utm_source=rss</link>
+  <pubDate>Mon, 30 Dec 2026 12:00:00 GMT</pubDate>
+  <description>模型在推理能力上提升明显。</description>
+</item>
+<item>
+  <title>另一条新闻</title>
+  <link>https://www.jiqizhixin.com/articles/2</link>
+  <pubDate>Tue, 31 Dec 2026 00:00:00 +0800</pubDate>
+  <description>正文摘要。</description>
+</item>
+</channel></rss>

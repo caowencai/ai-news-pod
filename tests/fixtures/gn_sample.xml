@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>test</title>
+<item>
+  <title>某AI公司完成亿元融资 - 36氪</title>
+  <link>https://news.google.com/rss/articles/abc1</link>
+  <pubDate>Mon, 30 Dec 2026 16:30:00 GMT</pubDate>
+  <description>&lt;a href="https://example.com"&gt;某AI公司完成亿元融资&lt;/a&gt;&amp;nbsp;&amp;nbsp;摘要内容</description>
+  <source url="https://36kr.com">36氪</source>
+</item>
+<item>
+  <title>无日期条目</title>
+  <link>https://news.google.com/rss/articles/abc2</link>
+  <description>没有 pubDate</description>
+  <source url="https://x.com">X</source>
+</item>
+<item>
+  <title>旧闻 - 财新</title>
+  <link>https://news.google.com/rss/articles/abc3</link>
+  <pubDate>Sat, 27 Dec 2026 08:00:00 GMT</pubDate>
+  <description>太早了</description>
+  <source url="https://caixin.com">财新</source>
+</item>
+</channel></rss>
