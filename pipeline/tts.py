@@ -153,7 +153,8 @@ def build_audio(segments: list[Segment], out_mp3: Path, cfg: AppConfig,
 
     def encode(bitrate: str, target: Path) -> None:
         base = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(list_file)]
-        tail = ["-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", bitrate, str(target)]
+        tail = ["-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", bitrate,
+                "-id3v2_version", "3", str(target)]
         try:
             _run(base + ["-af", "loudnorm=I=-16:TP=-1.5:LRA=11"] + tail)
         except RuntimeError:

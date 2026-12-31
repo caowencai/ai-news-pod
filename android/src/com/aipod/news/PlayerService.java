@@ -24,6 +24,7 @@ import android.os.Looper;
 import android.os.PowerManager;
 
 import java.io.File;
+import java.io.FileInputStream;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -52,6 +53,7 @@ public class PlayerService extends Service {
     private final List<Episode> playlist = new ArrayList<Episode>();
 
     private MediaPlayer mp;
+    private FileInputStream audioStream;
     private MediaSession session;
     private ProgressStore progress;
     private AudioManager audioManager;
@@ -241,6 +243,10 @@ public class PlayerService extends Service {
         return lastError;
     }
 
+    private void log(String msg) {
+        lastError = msg;
+    }
+
     private void ensureForeground() {
         try {
             Notification n = buildNotification();
@@ -304,6 +310,13 @@ public class PlayerService extends Service {
     }
 
     private void releasePlayer() {
+        if (audioStream != null) {
+            try {
+                audioStream.close();
+            } catch (Exception ignored) {
+            }
+            audioStream = null;
+        }
         if (mp != null) {
             try {
                 mp.reset();
@@ -395,7 +408,15 @@ public class PlayerService extends Service {
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                     .build());
             player.setWakeMode(getApplicationContext(), PowerManager.PARTIAL_WAKE_LOCK);
-            player.setDataSource(f.getAbsolutePath());
+            // Pass a file descriptor opened in our own process: system mediaserver
+            // cannot always open app-private paths on Android 10+ (scoped storage).
+            try {
+                audioStream = new FileInputStream(f);
+                player.setDataSource(audioStream.getFD());
+            } catch (Exception fdErr) {
+                log("FD 数据源失败，改用路径: " + fdErr);
+                player.setDataSource(f.getAbsolutePath());
+            }
             player.setOnPreparedListener(new MediaPlayer.OnPreparedListener() {
                 @Override
                 public void onPrepared(MediaPlayer m) {
