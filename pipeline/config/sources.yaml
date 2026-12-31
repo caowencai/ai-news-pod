@@ -20,7 +20,7 @@ tts:
   concurrency: 2
 
 publish:
-  base_url: "https://caowencai.github.io/ai-news-pod"
+  base_url: "https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages"
   show_title: "AI 早晚报"
   show_description: "每天早晚各一集：AI 技术圈大事、国内 AI/AI4S/机器人与先进制造投融资、世界宏观与政治、国内金融板块。双主播播报，适合通勤收听。"
   author: "AI 早晚报"
@@ -32,8 +32,8 @@ publish:
 sections:
   ai_tech:
     display_name: "AI 技术圈"
-    quota_min: 12
-    quota_max: 16
+    quota_min: 16
+    quota_max: 22
     target_minutes: 15
     host: "A"
     queries:
@@ -53,8 +53,8 @@ sections:
 
   funding:
     display_name: "国内 AI、AI4S、机器人与先进制造投融资"
-    quota_min: 12
-    quota_max: 16
+    quota_min: 16
+    quota_max: 22
     target_minutes: 15
     host: "B"
     queries:
@@ -73,8 +73,8 @@ sections:
 
   macro:
     display_name: "世界宏观与政治"
-    quota_min: 7
-    quota_max: 10
+    quota_min: 10
+    quota_max: 14
     target_minutes: 10
     host: "dialogue"
     queries:
@@ -90,8 +90,8 @@ sections:
 
   cn_finance:
     display_name: "国内金融板块"
-    quota_min: 7
-    quota_max: 10
+    quota_min: 10
+    quota_max: 14
     target_minutes: 8
     host: "B"
     queries:

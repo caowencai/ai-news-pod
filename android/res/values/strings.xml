@@ -14,9 +14,9 @@
     <string name="btn_forward">前进30秒</string>
     <string name="no_episodes">暂无节目，请检查网络后点击刷新</string>
     <string-array name="default_sources">
-        <item>https://caowencai.github.io/ai-news-pod</item>
-        <item>https://raw.githubusercontent.com/caowencai/ai-news-pod/gh-pages</item>
         <item>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages</item>
+        <item>https://raw.githubusercontent.com/caowencai/ai-news-pod/gh-pages</item>
+        <item>https://caowencai.github.io/ai-news-pod</item>
     </string-array>
     <string-array name="speeds">
         <item>0.9</item>

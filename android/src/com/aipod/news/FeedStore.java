@@ -92,6 +92,32 @@ public class FeedStore {
         return base + "/" + rel;
     }
 
+    private static String trimSlashes(String s) {
+        String t = s == null ? "" : s.trim();
+        while (t.endsWith("/")) t = t.substring(0, t.length() - 1);
+        return t;
+    }
+
+    public List<String> audioCandidates(String audioRel) {
+        String rel = audioRel == null ? "" : audioRel;
+        while (rel.startsWith("/")) rel = rel.substring(1);
+        List<String> ordered = new ArrayList<String>();
+        List<String> all = new ArrayList<String>();
+        all.add(currentBase);
+        all.addAll(bases);
+        for (String b : all) {
+            String t = trimSlashes(b);
+            if (!t.isEmpty() && t.contains("jsdelivr") && !ordered.contains(t)) ordered.add(t);
+        }
+        for (String b : all) {
+            String t = trimSlashes(b);
+            if (!t.isEmpty() && !ordered.contains(t)) ordered.add(t);
+        }
+        List<String> urls = new ArrayList<String>();
+        for (String b : ordered) urls.add(b + "/" + rel);
+        return urls;
+    }
+
     public static File audioFile(Context ctx, String episodeId) {
         File dir = ctx.getExternalFilesDir("episodes");
         if (dir == null) dir = new File(ctx.getFilesDir(), "episodes");

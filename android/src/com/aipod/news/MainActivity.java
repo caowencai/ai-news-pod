@@ -307,31 +307,36 @@ public class MainActivity extends Activity implements PlayerService.Listener {
         }
         downloading = true;
         downloadingId = ep.id;
-        final String url = store.audioUrl(ep.audio);
+        final List<String> urls = store.audioCandidates(ep.audio);
         final File target = FeedStore.audioFile(this, ep.id);
         tvStatus.setText("正在下载：" + ep.title + " 0%");
         io.execute(new Runnable() {
             @Override
             public void run() {
-                boolean ok = Downloader.download(url, target, new Downloader.Listener() {
-                    @Override
-                    public void onProgress(final int percent) {
-                        ui.post(new Runnable() {
-                            @Override
-                            public void run() {
-                                if (ep.id.equals(downloadingId)) {
-                                    tvStatus.setText("正在下载：" + ep.title + " " + percent + "%");
+                boolean ok = false;
+                for (String url : urls) {
+                    if (ok) break;
+                    ok = Downloader.download(url, target, new Downloader.Listener() {
+                        @Override
+                        public void onProgress(final int percent) {
+                            ui.post(new Runnable() {
+                                @Override
+                                public void run() {
+                                    if (ep.id.equals(downloadingId)) {
+                                        tvStatus.setText("正在下载：" + ep.title + " " + percent + "%");
+                                    }
                                 }
-                            }
-                        });
-                    }
-                });
+                            });
+                        }
+                    });
+                }
+                final boolean success = ok;
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
                         downloading = false;
                         downloadingId = null;
-                        if (ok) {
+                        if (success) {
                             tvStatus.setText("下载完成 · 来源：" + store.lastSource());
                             if (playAfter) {
                                 playEpisode(ep, idx);

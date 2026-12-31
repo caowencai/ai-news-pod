@@ -81,10 +81,10 @@ def _chunk_prompt(section_name: str, host: str, items: list[SelectedItem],
                   group_index: int, group_count: int, prompts_dir: Path) -> tuple[str, str]:
     common = (prompts_dir / "script_common.md").read_text(encoding="utf-8")
     instr = (prompts_dir / "script_section.md").read_text(encoding="utf-8")
-    per_item = 250
+    per_item = 300
     target_chars = per_item * len(items)
     lines = [f"板块：{section_name}", f"host：{host}",
-             f"本次条目：{len(items)} 条；每条至少 {per_item} 字（每条 250-350 字为合格），"
+             f"本次条目：{len(items)} 条；每条至少 {per_item} 字（每条 300-400 字为合格），"
              f"本次合计约 {target_chars} 字"]
     if group_index == 0:
         lines.append("这是本板块第一组条目：先用一句自然的板块转场开场，再逐条播报。")
@@ -111,7 +111,7 @@ def _write_section(section_id: str, section_name: str, host: str,
     all_segs: list[Segment] = []
     for gi, group in enumerate(groups):
         system, user = _chunk_prompt(section_name, host, group, gi, len(groups), prompts_dir)
-        group_target = 250 * len(group)
+        group_target = 300 * len(group)
         cur_user = user
         added = False
         for attempt in range(2):
