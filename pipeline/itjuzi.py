@@ -168,16 +168,28 @@ def _scrape_rows(industries: list[str], url: str = DEFAULT_URL,
                     ctx.add_cookies(cookies)
             page = ctx.new_page()
             loaded = False
+            # Warm up on the homepage first: the anti-bot challenge sets cookies
+            # there, after which the list page usually renders directly.
+            try:
+                page.goto("https://www.itjuzi.com/", timeout=30000, wait_until="domcontentloaded")
+                page.wait_for_timeout(4000)
+            except Exception as exc:  # noqa: BLE001
+                log.info("itjuzi homepage warm-up failed: %s", exc)
             for nav_attempt in range(3):
                 try:
                     resp = page.goto(url, timeout=45000, wait_until="domcontentloaded")
-                    if resp is not None and resp.status >= 500:
-                        log.warning("itjuzi goto status %s", resp.status)
-                    page.wait_for_function(
-                        "document.body && document.body.innerText.includes('条投资事件')",
-                        timeout=timeout_ms)
-                    loaded = True
-                    break
+                    status = resp.status if resp is not None else None
+                    try:
+                        page.wait_for_function(
+                            "document.body && document.body.innerText.includes('条投资事件')",
+                            timeout=timeout_ms)
+                        loaded = True
+                        break
+                    except Exception:
+                        body_len = page.evaluate("document.body ? document.body.innerText.length : 0")
+                        log.warning("itjuzi load attempt %d: status=%s title=%r body_len=%s",
+                                    nav_attempt + 1, status, page.title(), body_len)
+                        page.wait_for_timeout(3000)
                 except Exception as exc:  # noqa: BLE001
                     log.warning("itjuzi load attempt %d failed: %s", nav_attempt + 1, exc)
                     page.wait_for_timeout(2000)
