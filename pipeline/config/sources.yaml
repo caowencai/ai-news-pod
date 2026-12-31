@@ -1,0 +1,94 @@
+llm:
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  api_key_env: "DEEPSEEK_API_KEY"
+  temperature: 0.3
+  max_tokens: 4096
+  timeout: 120
+
+window:
+  hours: 12
+  tolerance_minutes: 60
+
+tts:
+  voice_a: "zh-CN-YunxiNeural"
+  voice_b: "zh-CN-XiaoxiaoNeural"
+  rate: "+5%"
+  bitrate: "40k"
+  fallback_bitrate: "32k"
+  max_bytes: 20000000
+  concurrency: 2
+
+publish:
+  base_url: "https://OWNER.github.io/REPO"
+  show_title: "AI 早晚报"
+  show_description: "每天早晚各一集：AI 技术圈大事、国内 AI/AI4S/机器人与先进制造投融资、世界宏观与政治、国内金融板块。双主播播报，适合通勤收听。"
+  author: "AI 早晚报"
+  language: "zh-cn"
+  keep_episodes: 8
+  recent_days: 3
+  gh_pages_branch: "gh-pages"
+
+sections:
+  ai_tech:
+    display_name: "AI 技术圈"
+    quota_min: 8
+    quota_max: 12
+    target_minutes: 15
+    host: "A"
+    queries:
+      - {q: "AI 大模型 发布", lang: "zh"}
+      - {q: "AI 模型 开源", lang: "zh"}
+      - {q: "AI 芯片 算力", lang: "zh"}
+      - {q: "OpenAI OR Anthropic OR DeepMind", lang: "en"}
+      - {q: "AI model release open source", lang: "en"}
+    feeds:
+      - {name: "机器之心", url: "https://www.jiqizhixin.com/rss"}
+      - {name: "36氪", url: "https://36kr.com/feed"}
+      - {name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml"}
+      - {name: "Simon Willison", url: "https://simonwillison.net/atom/everything/"}
+
+  funding:
+    display_name: "国内 AI、AI4S、机器人与先进制造投融资"
+    quota_min: 8
+    quota_max: 12
+    target_minutes: 15
+    host: "B"
+    queries:
+      - {q: "AI 完成 融资", lang: "zh"}
+      - {q: "具身智能 融资", lang: "zh"}
+      - {q: "人形机器人 融资", lang: "zh"}
+      - {q: "AI4S 科学智能 融资", lang: "zh"}
+      - {q: "先进制造 融资 亿元", lang: "zh"}
+      - {q: "半导体 芯片 融资", lang: "zh"}
+      - {q: "机器人 完成 轮融资", lang: "zh"}
+    feeds: []
+
+  macro:
+    display_name: "世界宏观与政治"
+    quota_min: 5
+    quota_max: 7
+    target_minutes: 10
+    host: "dialogue"
+    queries:
+      - {q: "美联储 利率 政策", lang: "zh"}
+      - {q: "全球经济 地缘政治", lang: "zh"}
+      - {q: "央行 货币政策 欧洲 日本", lang: "zh"}
+      - {q: "Federal Reserve interest rates", lang: "en"}
+      - {q: "world economy geopolitics", lang: "en"}
+      - {q: "oil gold commodities prices", lang: "en"}
+    feeds: []
+
+  cn_finance:
+    display_name: "国内金融板块"
+    quota_min: 5
+    quota_max: 8
+    target_minutes: 8
+    host: "B"
+    queries:
+      - {q: "A股 收盘 板块", lang: "zh"}
+      - {q: "证监会 监管 政策", lang: "zh"}
+      - {q: "央行 货币政策 降准 降息", lang: "zh"}
+      - {q: "银行 券商 保险 动态", lang: "zh"}
+      - {q: "财政部 债券 财政政策", lang: "zh"}
+    feeds: []
