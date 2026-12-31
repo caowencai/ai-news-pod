@@ -50,6 +50,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
     private boolean userSeeking = false;
     private Episode pendingPlay = null;
     private int pendingIndex = 0;
+    private List<String> pendingUrls = null;
 
     private final ExecutorService io = Executors.newSingleThreadExecutor();
     private final Handler ui = new Handler(Looper.getMainLooper());
@@ -70,9 +71,12 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             if (pendingPlay != null) {
                 Episode ep = pendingPlay;
                 int idx = pendingIndex;
+                List<String> urls = pendingUrls;
                 pendingPlay = null;
+                pendingUrls = null;
                 service.setPlaylist(episodes);
-                service.playEpisode(ep, idx);
+                if (urls != null && !urls.isEmpty()) service.playEpisodeStream(ep, idx, urls);
+                else service.playEpisode(ep, idx);
             }
             renderList();
             updateUi();
@@ -302,10 +306,34 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             } else {
                 pendingPlay = ep;
                 pendingIndex = idx;
+                pendingUrls = null;
             }
             return;
         }
-        startDownload(ep, idx, true);
+        // No local file: stream directly from the best mirror (instant start, no 16MB wait)
+        ensureServiceStarted();
+        tvStatus.setText("正在连接音频源…");
+        final Episode fep = ep;
+        final int fidx = idx;
+        io.execute(new Runnable() {
+            @Override
+            public void run() {
+                final List<String> urls = store.streamUrls(fep);
+                ui.post(new Runnable() {
+                    @Override
+                    public void run() {
+                        if (service != null) {
+                            service.setPlaylist(episodes);
+                            service.playEpisodeStream(fep, fidx, urls);
+                        } else {
+                            pendingPlay = fep;
+                            pendingIndex = fidx;
+                            pendingUrls = urls;
+                        }
+                    }
+                });
+            }
+        });
     }
 
     private void startDownload(final Episode ep, final int idx, final boolean playAfter) {
@@ -531,6 +559,8 @@ public class MainActivity extends Activity implements PlayerService.Listener {
         }
         if (service.getState() == PlayerService.State.ERROR) {
             tvStatus.setText("播放失败：" + service.getLastError());
+        } else if (service.getState() == PlayerService.State.PREPARING) {
+            tvStatus.setText("正在缓冲音频…");
         }
         long pos = service.getPosition();
         long dur = service.getDuration();
@@ -574,7 +604,7 @@ public class MainActivity extends Activity implements PlayerService.Listener {
                 ViewGroup.LayoutParams.WRAP_CONTENT));
 
         final CheckBox cb = new CheckBox(this);
-        cb.setText("自动下载最新一集");
+        cb.setText("后台预下载最新一集（离线可听）");
         cb.setTextColor(getResources().getColor(R.color.text_primary));
         cb.setChecked(Config.autoDownload(this));
         ll.addView(cb);

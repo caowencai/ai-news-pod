@@ -54,6 +54,8 @@ public class PlayerService extends Service {
 
     private MediaPlayer mp;
     private FileInputStream audioStream;
+    private List<String> streamUrls;
+    private int streamUrlIdx = 0;
     private MediaSession session;
     private ProgressStore progress;
     private AudioManager audioManager;
@@ -366,12 +368,29 @@ public class PlayerService extends Service {
     public void playEpisode(Episode ep, int idx) {
         if (ep == null) return;
         File f = FeedStore.audioFile(this, ep.id);
-        if (!f.exists() || f.length() == 0) {
-            releasePlayer();
-            lastError = "音频文件不存在: " + f.getAbsolutePath();
-            state = State.ERROR;
-            ensureForeground();
-            notifyListeners();
+        streamUrls = null;
+        streamUrlIdx = 0;
+        startPlay(ep, idx, f, null);
+    }
+
+    public void playEpisodeStream(Episode ep, int idx, List<String> urls) {
+        if (ep == null || urls == null || urls.isEmpty()) return;
+        streamUrls = new ArrayList<String>(urls);
+        streamUrlIdx = 0;
+        startPlay(ep, idx, null, streamUrls.get(0));
+    }
+
+    private void startPlay(Episode ep, int idx, final File localFile, final String streamUrl) {
+        if (localFile != null) {
+            if (!localFile.exists() || localFile.length() == 0) {
+                releasePlayer();
+                lastError = "音频文件不存在: " + localFile.getAbsolutePath();
+                state = State.ERROR;
+                ensureForeground();
+                notifyListeners();
+                return;
+            }
+        } else if (streamUrl == null) {
             return;
         }
         savePosition();
@@ -408,20 +427,25 @@ public class PlayerService extends Service {
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                     .build());
             player.setWakeMode(getApplicationContext(), PowerManager.PARTIAL_WAKE_LOCK);
-            // Pass a file descriptor opened in our own process: system mediaserver
-            // cannot always open app-private paths on Android 10+ (scoped storage).
-            try {
-                audioStream = new FileInputStream(f);
-                player.setDataSource(audioStream.getFD());
-            } catch (Exception fdErr) {
-                log("FD 数据源失败，改用路径: " + fdErr);
-                player.setDataSource(f.getAbsolutePath());
+            if (localFile != null) {
+                // Pass a file descriptor opened in our own process: system mediaserver
+                // cannot always open app-private paths on Android 10+ (scoped storage).
+                try {
+                    audioStream = new FileInputStream(localFile);
+                    player.setDataSource(audioStream.getFD());
+                } catch (Exception fdErr) {
+                    log("FD 数据源失败，改用路径: " + fdErr);
+                    player.setDataSource(localFile.getAbsolutePath());
+                }
+            } else {
+                player.setDataSource(streamUrl);
             }
             player.setOnPreparedListener(new MediaPlayer.OnPreparedListener() {
                 @Override
                 public void onPrepared(MediaPlayer m) {
                     if (m != mp) return;
                     try {
+                        lastError = "";
                         int dur = m.getDuration();
                         long pos = progress.getPosition(ep.id);
                         if (pos > 1000 && pos < dur - 3000) {
@@ -466,15 +490,26 @@ public class PlayerService extends Service {
             player.setOnErrorListener(new MediaPlayer.OnErrorListener() {
                 @Override
                 public boolean onError(MediaPlayer m, int what, int extra) {
-                    if (m == mp) {
-                        lastError = "播放器错误 what=" + what + " extra=" + extra
-                                + " size=" + f.length();
-                        releasePlayer();
-                        state = State.ERROR;
-                        ensureForeground();
-                        updateSession();
-                        notifyListeners();
+                    if (m != mp) return true;
+                    lastError = streamUrl != null
+                            ? ("流媒体错误 what=" + what + " extra=" + extra + " url=" + streamUrl)
+                            : ("播放器错误 what=" + what + " extra=" + extra + " size=" + localFile.length());
+                    releasePlayer();
+                    if (streamUrl != null && streamUrls != null && streamUrlIdx + 1 < streamUrls.size()) {
+                        streamUrlIdx++;
+                        final String next = streamUrls.get(streamUrlIdx);
+                        handler.post(new Runnable() {
+                            @Override
+                            public void run() {
+                                startPlay(ep, index, null, next);
+                            }
+                        });
+                        return true;
                     }
+                    state = State.ERROR;
+                    ensureForeground();
+                    updateSession();
+                    notifyListeners();
                     return true;
                 }
             });

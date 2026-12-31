@@ -46,7 +46,7 @@ public class Config {
     }
 
     public static boolean autoDownload(Context ctx) {
-        return prefs(ctx).getBoolean("auto_download", true);
+        return prefs(ctx).getBoolean("auto_download", false);
     }
 
     public static void setAutoDownload(Context ctx, boolean v) {

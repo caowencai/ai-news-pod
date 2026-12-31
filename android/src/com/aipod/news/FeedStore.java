@@ -135,6 +135,47 @@ public class FeedStore {
         return urls;
     }
 
+    public static long probeSize(String url) {
+        java.net.HttpURLConnection c = null;
+        try {
+            c = Http.open(url, 6000, 6000);
+            c.setRequestProperty("Range", "bytes=0-0");
+            int code = c.getResponseCode();
+            if (code != 200 && code != 206) return -1;
+            String cr = c.getHeaderField("Content-Range");
+            if (cr != null && cr.contains("/")) {
+                try {
+                    return Long.parseLong(cr.substring(cr.lastIndexOf('/') + 1).trim());
+                } catch (Exception ignored) {
+                }
+            }
+            long len = c.getContentLengthLong();
+            if (code == 206 && len == 1 && cr == null) return -1;
+            return len;
+        } catch (Exception e) {
+            return -1;
+        } finally {
+            if (c != null) c.disconnect();
+        }
+    }
+
+    public List<String> streamUrls(Episode ep) {
+        List<String> cands = audioCandidates(ep.audio);
+        List<String> matched = new ArrayList<String>();
+        List<String> others = new ArrayList<String>();
+        for (String u : cands) {
+            long sz = probeSize(u);
+            if (sz > 0) {
+                boolean ok = ep.size <= 0 || Math.abs(sz - ep.size) <= Math.max(300000L, ep.size / 50);
+                if (ok) matched.add(u); else others.add(u);
+            }
+        }
+        List<String> out = new ArrayList<String>(matched);
+        out.addAll(others);
+        if (out.isEmpty()) out.addAll(cands);
+        return out;
+    }
+
     public static File audioFile(Context ctx, String episodeId) {
         File dir = ctx.getExternalFilesDir("episodes");
         if (dir == null) dir = new File(ctx.getFilesDir(), "episodes");
