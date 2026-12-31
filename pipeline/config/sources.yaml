@@ -20,7 +20,7 @@ tts:
   concurrency: 2
 
 publish:
-  base_url: "https://OWNER.github.io/REPO"
+  base_url: "https://caowencai.github.io/ai-news-pod"
   show_title: "AI 早晚报"
   show_description: "每天早晚各一集：AI 技术圈大事、国内 AI/AI4S/机器人与先进制造投融资、世界宏观与政治、国内金融板块。双主播播报，适合通勤收听。"
   author: "AI 早晚报"
