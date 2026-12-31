@@ -57,30 +57,47 @@ public class FeedStore {
 
     public List<Episode> refresh() throws IOException {
         IOException last = null;
+        String bestBody = null;
+        String bestBase = null;
+        String bestUpdated = "";
+        List<Episode> bestEps = null;
         for (String base : bases) {
-            String b = base.trim();
+            String b = trimSlashes(base);
             if (b.isEmpty()) continue;
-            while (b.endsWith("/")) b = b.substring(0, b.length() - 1);
             try {
-                String body = Http.getString(b + "/episodes.json", 15000);
+                String body = Http.getString(b + "/episodes.json", 10000);
+                String updated = "";
+                try {
+                    updated = new org.json.JSONObject(body).optString("updated_at", "");
+                } catch (Exception ignored) {
+                }
                 List<Episode> eps = Episode.parseEpisodes(body);
-                File tmp = new File(ctx.getFilesDir(), "episodes.json.tmp");
-                FileOutputStream out = new FileOutputStream(tmp);
-                out.write(body.getBytes(StandardCharsets.UTF_8));
-                out.close();
-                File dst = cacheFile();
-                if (dst.exists()) dst.delete();
-                if (!tmp.renameTo(dst)) throw new IOException("cache write failed");
-                currentBase = b;
-                if (b.contains("jsdelivr")) lastSource = "jsDelivr";
-                else if (b.contains("raw.githubusercontent")) lastSource = "raw.githubusercontent";
-                else lastSource = "GitHub Pages";
-                return eps;
+                if (bestEps == null || updated.compareTo(bestUpdated) > 0) {
+                    bestBody = body;
+                    bestBase = b;
+                    bestUpdated = updated;
+                    bestEps = eps;
+                }
             } catch (Exception e) {
                 last = (e instanceof IOException) ? (IOException) e : new IOException(e);
             }
         }
-        throw last != null ? last : new IOException("没有可用的订阅源地址");
+        if (bestEps == null) throw last != null ? last : new IOException("没有可用的订阅源地址");
+        try {
+            File tmp = new File(ctx.getFilesDir(), "episodes.json.tmp");
+            FileOutputStream out = new FileOutputStream(tmp);
+            out.write(bestBody.getBytes(StandardCharsets.UTF_8));
+            out.close();
+            File dst = cacheFile();
+            if (dst.exists()) dst.delete();
+            if (!tmp.renameTo(dst)) throw new IOException("cache write failed");
+        } catch (Exception ignored) {
+        }
+        currentBase = bestBase;
+        if (bestBase.contains("jsdelivr")) lastSource = "jsDelivr";
+        else if (bestBase.contains("raw.githubusercontent")) lastSource = "raw.githubusercontent";
+        else lastSource = "GitHub Pages";
+        return bestEps;
     }
 
     public String audioUrl(String audioRel) {
