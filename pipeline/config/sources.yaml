@@ -46,6 +46,7 @@ sections:
       - {q: "OpenAI OR Anthropic OR DeepMind", lang: "en"}
       - {q: "AI model release open source", lang: "en"}
     feeds:
+      - {name: "AIHOT", url: "https://aihot.news/feed/all.xml"}
       - {name: "量子位", url: "https://www.qbitai.com/feed"}
       - {name: "虎嗅", url: "https://www.huxiu.com/rss/0.xml"}
       - {name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml"}
