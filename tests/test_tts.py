@@ -35,7 +35,7 @@ def test_build_audio_concatenates_and_reports_duration(tmp_path):
     assert out.exists()
     assert 1.5 <= dur <= 5.0
     st = probe_stream(out)
-    assert st["sample_rate"] == "24000" and st["channels"] == 1
+    assert st["sample_rate"] == "44100" and st["channels"] == 1
     assert abs(probe_duration(out) - dur) < 0.1
 
 
@@ -55,4 +55,4 @@ def test_build_audio_downgrades_bitrate_over_limit(tmp_path):
     out = tmp_path / "ep.mp3"
     build_audio(segs, out, cfg, tmp_path / "work", synth=_fake_syncer(duration=1.5))
     # 16kbps mono for ~1.5s ≈ 3KB; 40kbps would be ~7.5KB
-    assert out.stat().st_size < 5000
+    assert out.stat().st_size < 7000

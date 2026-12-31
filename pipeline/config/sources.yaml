@@ -14,7 +14,7 @@ tts:
   voice_a: "zh-CN-YunxiNeural"
   voice_b: "zh-CN-XiaoxiaoNeural"
   rate: "+5%"
-  bitrate: "40k"
+  bitrate: "48k"
   fallback_bitrate: "32k"
   max_bytes: 20000000
   concurrency: 2

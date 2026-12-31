@@ -287,6 +287,13 @@ public class MainActivity extends Activity implements PlayerService.Listener {
     private void playEpisode(Episode ep, int idx) {
         if (ep == null) return;
         File f = FeedStore.audioFile(this, ep.id);
+        if (f.exists() && f.length() > 0 && ep.size > 0) {
+            long len = f.length();
+            boolean sizeOk = Math.abs(len - ep.size) <= Math.max(300000L, ep.size / 50);
+            if (!sizeOk) {
+                f.delete(); // stale/corrupt cached copy from an earlier version
+            }
+        }
         if (f.exists() && f.length() > 0) {
             ensureServiceStarted();
             if (service != null) {
