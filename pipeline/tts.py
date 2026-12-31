@@ -19,7 +19,7 @@ class TTSError(Exception):
     pass
 
 
-def split_for_tts(text: str, max_chars: int = 280) -> list[str]:
+def split_for_tts(text: str, max_chars: int = 180) -> list[str]:
     text = (text or "").strip()
     if not text:
         return []
@@ -54,7 +54,7 @@ async def _edge_save(text: str, voice: str, rate: str, out_path: Path,
 
 
 async def synth_text(text: str, voice: str, rate: str, out_path: Path, *,
-                     communicate_cls=None, retries: int = 3) -> None:
+                     communicate_cls=None, retries: int = 4) -> None:
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     last: Exception | None = None
@@ -68,7 +68,7 @@ async def synth_text(text: str, voice: str, rate: str, out_path: Path, *,
             last = exc
             log.warning("TTS failed for %s (attempt %d/%d): %s",
                         out_path.name, attempt + 1, retries, exc)
-            await asyncio.sleep(1 + attempt)
+            await asyncio.sleep(2 * (attempt + 1))
     raise TTSError(f"TTS failed after {retries} attempts: {last}") from last
 
 
