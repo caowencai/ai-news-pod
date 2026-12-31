@@ -15,8 +15,8 @@ import java.util.List;
 public class FeedStore {
     private final Context ctx;
     private final List<String> bases;
-    private String lastSource = "本地缓存";
-    private String currentBase;
+    private volatile String lastSource = "本地缓存";
+    private volatile String currentBase;
 
     public FeedStore(Context ctx, List<String> bases) {
         this.ctx = ctx.getApplicationContext();

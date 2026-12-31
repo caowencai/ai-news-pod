@@ -40,11 +40,14 @@ sections:
       - {q: "AI 大模型 发布", lang: "zh"}
       - {q: "AI 模型 开源", lang: "zh"}
       - {q: "AI 芯片 算力", lang: "zh"}
+      - {q: "site:jiqizhixin.com", lang: "zh"}
+      - {q: "site:qbitai.com", lang: "zh"}
+      - {q: "site:36kr.com AI 大模型", lang: "zh"}
       - {q: "OpenAI OR Anthropic OR DeepMind", lang: "en"}
       - {q: "AI model release open source", lang: "en"}
     feeds:
-      - {name: "机器之心", url: "https://www.jiqizhixin.com/rss"}
-      - {name: "36氪", url: "https://36kr.com/feed"}
+      - {name: "量子位", url: "https://www.qbitai.com/feed"}
+      - {name: "虎嗅", url: "https://www.huxiu.com/rss/0.xml"}
       - {name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml"}
       - {name: "Simon Willison", url: "https://simonwillison.net/atom/everything/"}
 
@@ -62,7 +65,11 @@ sections:
       - {q: "先进制造 融资 亿元", lang: "zh"}
       - {q: "半导体 芯片 融资", lang: "zh"}
       - {q: "机器人 完成 轮融资", lang: "zh"}
-    feeds: []
+      - {q: "site:36kr.com 融资", lang: "zh"}
+      - {q: "site:pedaily.cn 融资", lang: "zh"}
+      - {q: "site:qbitai.com 融资", lang: "zh"}
+    feeds:
+      - {name: "虎嗅", url: "https://www.huxiu.com/rss/0.xml"}
 
   macro:
     display_name: "世界宏观与政治"
@@ -77,6 +84,8 @@ sections:
       - {q: "Federal Reserve interest rates", lang: "en"}
       - {q: "world economy geopolitics", lang: "en"}
       - {q: "oil gold commodities prices", lang: "en"}
+      - {q: "site:reuters.com economy", lang: "en"}
+      - {q: "site:ft.com world economy", lang: "en"}
     feeds: []
 
   cn_finance:
@@ -91,4 +100,9 @@ sections:
       - {q: "央行 货币政策 降准 降息", lang: "zh"}
       - {q: "银行 券商 保险 动态", lang: "zh"}
       - {q: "财政部 债券 财政政策", lang: "zh"}
-    feeds: []
+      - {q: "site:yicai.com 金融", lang: "zh"}
+      - {q: "site:stcn.com", lang: "zh"}
+      - {q: "site:21jingji.com 金融", lang: "zh"}
+      - {q: "site:caixin.com 金融", lang: "zh"}
+    feeds:
+      - {name: "虎嗅", url: "https://www.huxiu.com/rss/0.xml"}
