@@ -9,11 +9,8 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
-import android.media.AudioAttributes;
 import android.media.AudioManager;
 import android.media.MediaMetadata;
-import android.media.MediaPlayer;
-import android.media.PlaybackParams;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
 import android.os.Binder;
@@ -21,13 +18,22 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
-import android.os.PowerManager;
+import android.view.View;
+import android.webkit.JavascriptInterface;
+import android.webkit.WebChromeClient;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
 
 import java.io.File;
-import java.io.FileInputStream;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Playback is done by an HTML5 <audio> element inside a hidden WebView: the
+ * chromium WebView media stack is far more compatible across car head units
+ * than the device's system MediaPlayer (which returns vendor errors like -38
+ * on some units). We keep MediaSession / notification / audio focus ourselves.
+ */
 public class PlayerService extends Service {
     public enum State { IDLE, PREPARING, PLAYING, PAUSED, ENDED, ERROR }
 
@@ -47,25 +53,49 @@ public class PlayerService extends Service {
     private static final int NOTIF_ID = 1;
     private static final String CHANNEL_ID = "playback";
 
+    private static final String PLAYER_HTML =
+            "<!doctype html><html><head><meta charset='utf-8'><style>body{margin:0}</style></head><body>"
+            + "<audio id='a' preload='auto'></audio><script>"
+            + "var a=document.getElementById('a');var started=false;"
+            + "function post(){try{AndroidBridge.onTime(a.currentTime*1000,(a.duration&&isFinite(a.duration))?a.duration*1000:0);}catch(e){}}"
+            + "a.addEventListener('loadedmetadata',function(){try{AndroidBridge.onMeta(a.duration*1000);}catch(e){}});"
+            + "a.addEventListener('timeupdate',post);"
+            + "a.addEventListener('playing',function(){try{AndroidBridge.onPlaying();}catch(e){}});"
+            + "a.addEventListener('waiting',function(){try{AndroidBridge.onBuffering();}catch(e){}});"
+            + "a.addEventListener('ended',function(){try{AndroidBridge.onEnded();}catch(e){}});"
+            + "a.addEventListener('error',function(){var e=a.error;try{AndroidBridge.onErr(e?('code '+e.code+' '+(e.message||'')):'unknown');}catch(x){}});"
+            + "window.playAudio=function(url,posSec,rate){started=false;a.pause();a.src=url;a.playbackRate=rate;"
+            + "var go=function(){if(started)return;started=true;try{if(posSec>0)a.currentTime=posSec;}catch(e){}"
+            + "a.play().then(function(){try{AndroidBridge.onPlaying();}catch(e){}}).catch(function(err){try{AndroidBridge.onErr('play: '+err);}catch(e){}});};"
+            + "if(a.readyState>=1){go();}else{a.addEventListener('loadedmetadata',go,{once:true});}};"
+            + "window.pauseAudio=function(){a.pause();};"
+            + "window.resumeAudio=function(){a.play().then(function(){try{AndroidBridge.onPlaying();}catch(e){}}).catch(function(err){try{AndroidBridge.onErr('resume: '+err);}catch(e){}});};"
+            + "window.seekAudio=function(sec){try{a.currentTime=sec;}catch(e){}};"
+            + "window.setRate=function(r){try{a.playbackRate=r;}catch(e){}};"
+            + "</script></body></html>";
+
     private final IBinder binder = new LocalBinder();
     private final List<Listener> listeners = new ArrayList<Listener>();
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final List<Episode> playlist = new ArrayList<Episode>();
 
-    private MediaPlayer mp;
-    private FileInputStream audioStream;
-    private List<String> streamUrls;
-    private int streamUrlIdx = 0;
+    private WebView web;
     private MediaSession session;
     private ProgressStore progress;
     private AudioManager audioManager;
     private State state = State.IDLE;
     private int index = -1;
     private float speed = 1.0f;
+    private long jsPosition = 0;
+    private long jsDuration = 0;
+    private long lastSave = 0;
     private boolean resumeOnFocus = false;
     private boolean foregroundStarted = false;
-    private String lastError = "";
     private boolean noisyRegistered = false;
+    private String lastError = "";
+    private String currentUrl = null;
+    private List<String> streamUrls = null;
+    private int streamUrlIdx = 0;
 
     private final AudioManager.OnAudioFocusChangeListener focusListener =
             new AudioManager.OnAudioFocusChangeListener() {
@@ -99,15 +129,128 @@ public class PlayerService extends Service {
         }
     };
 
-    private final Runnable ticker = new Runnable() {
-        @Override
-        public void run() {
-            savePosition();
-            if (state == State.PLAYING) {
-                handler.postDelayed(this, 5000);
-            }
+    private class Bridge {
+        @JavascriptInterface
+        public void onTime(final double posMs, final double durMs) {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    jsPosition = (long) Math.max(0, posMs);
+                    if (durMs > 0 && !Double.isInfinite(durMs)) jsDuration = (long) durMs;
+                    long now = System.currentTimeMillis();
+                    if (now - lastSave > 3000) {
+                        lastSave = now;
+                        savePosition();
+                    }
+                }
+            });
         }
-    };
+
+        @JavascriptInterface
+        public void onMeta(final double durMs) {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    if (durMs > 0 && !Double.isInfinite(durMs)) jsDuration = (long) durMs;
+                    updateSession();
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void onPlaying() {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    lastError = "";
+                    if (state != State.PLAYING) {
+                        state = State.PLAYING;
+                        ensureForeground();
+                        updateSession();
+                        notifyListeners();
+                    }
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void onBuffering() {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    if (state == State.PLAYING) {
+                        state = State.PREPARING;
+                        updateSession();
+                        notifyListeners();
+                    }
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void onEnded() {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    Episode cur = getCurrent();
+                    if (cur != null) progress.setPosition(cur.id, jsDuration > 0 ? jsDuration : cur.durationSec * 1000L);
+                    if (index + 1 < playlist.size()) {
+                        Episode next = playlist.get(index + 1);
+                        File nf = FeedStore.audioFile(PlayerService.this, next.id);
+                        if (nf.exists() && nf.length() > 0) {
+                            playEpisode(next, index + 1);
+                            return;
+                        }
+                    }
+                    state = State.ENDED;
+                    ensureForeground();
+                    updateSession();
+                    notifyListeners();
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void onErr(final String msg) {
+            handler.post(new Runnable() {
+                @Override
+                public void run() {
+                    lastError = (currentUrl != null && currentUrl.startsWith("http") ? "流媒体错误: " : "播放器错误: ")
+                            + msg + (currentUrl != null ? " url=" + currentUrl : "");
+                    if (streamUrls != null && streamUrlIdx + 1 < streamUrls.size()) {
+                        streamUrlIdx++;
+                        String next = streamUrls.get(streamUrlIdx);
+                        Episode cur = getCurrent();
+                        if (cur != null) {
+                            startPlay(cur, index, next);
+                            return;
+                        }
+                    }
+                    state = State.ERROR;
+                    ensureForeground();
+                    updateSession();
+                    notifyListeners();
+                }
+            });
+        }
+    }
+
+    private void js(final String code) {
+        if (web == null) return;
+        web.post(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    web.evaluateJavascript(code, null);
+                } catch (Exception ignored) {
+                }
+            }
+        });
+    }
+
+    private static String jsStr(String s) {
+        return "'" + (s == null ? "" : s.replace("\\", "\\\\").replace("'", "\\'")) + "'";
+    }
 
     @Override
     public void onCreate() {
@@ -116,6 +259,23 @@ public class PlayerService extends Service {
         audioManager = (AudioManager) getSystemService(Context.AUDIO_SERVICE);
         speed = Config.speed(this);
         createChannel();
+
+        web = new WebView(getApplicationContext());
+        web.setVisibility(View.GONE);
+        WebSettings ws = web.getSettings();
+        ws.setJavaScriptEnabled(true);
+        ws.setDomStorageEnabled(true);
+        ws.setMediaPlaybackRequiresUserGesture(false);
+        ws.setAllowFileAccess(true);
+        ws.setAllowFileAccessFromFileURLs(true);
+        ws.setAllowUniversalAccessFromFileURLs(true);
+        if (Build.VERSION.SDK_INT >= 21) {
+            ws.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+        }
+        web.setWebChromeClient(new WebChromeClient());
+        web.addJavascriptInterface(new Bridge(), "AndroidBridge");
+        web.loadDataWithBaseURL("https://caowencai.github.io/", PLAYER_HTML, "text/html", "utf-8", null);
+
         session = new MediaSession(this, "AIPod");
         session.setCallback(new MediaSession.Callback() {
             @Override
@@ -170,9 +330,8 @@ public class PlayerService extends Service {
 
     @Override
     public void onDestroy() {
-        handler.removeCallbacks(ticker);
         savePosition();
-        releasePlayer();
+        js("pauseAudio()");
         if (noisyRegistered) {
             try {
                 unregisterReceiver(noisyReceiver);
@@ -183,6 +342,13 @@ public class PlayerService extends Service {
         if (session != null) {
             session.setActive(false);
             session.release();
+        }
+        if (web != null) {
+            try {
+                web.destroy();
+            } catch (Exception ignored) {
+            }
+            web = null;
         }
         super.onDestroy();
     }
@@ -212,7 +378,7 @@ public class PlayerService extends Service {
     private Notification buildNotification() {
         Episode cur = getCurrent();
         String title = cur != null ? cur.title : getString(R.string.show_title);
-        String text = state == State.PREPARING ? "准备中" : (cur != null ? cur.slotLabel() : "");
+        String text = state == State.PREPARING ? "缓冲中" : (cur != null ? cur.slotLabel() : "");
         boolean playing = state == State.PLAYING;
 
         Notification.Builder b;
@@ -243,10 +409,6 @@ public class PlayerService extends Service {
 
     public String getLastError() {
         return lastError;
-    }
-
-    private void log(String msg) {
-        lastError = msg;
     }
 
     private void ensureForeground() {
@@ -311,44 +473,10 @@ public class PlayerService extends Service {
         if (audioManager != null) audioManager.abandonAudioFocus(focusListener);
     }
 
-    private void releasePlayer() {
-        if (audioStream != null) {
-            try {
-                audioStream.close();
-            } catch (Exception ignored) {
-            }
-            audioStream = null;
-        }
-        if (mp != null) {
-            try {
-                mp.reset();
-                mp.release();
-            } catch (Exception ignored) {
-            }
-            mp = null;
-        }
-    }
-
     private void savePosition() {
         Episode cur = getCurrent();
-        if (cur == null || mp == null) return;
-        try {
-            int pos = mp.getCurrentPosition();
-            if (pos > 0) progress.setPosition(cur.id, pos);
-        } catch (Exception ignored) {
-        }
-    }
-
-    private void applySpeed() {
-        if (mp == null || Build.VERSION.SDK_INT < 23) return;
-        if (Math.abs(speed - 1.0f) < 0.001f) return;
-        try {
-            PlaybackParams params = mp.getPlaybackParams();
-            params.setSpeed(speed);
-            mp.setPlaybackParams(params);
-        } catch (Exception e) {
-            lastError = "倍速设置失败: " + e.getMessage();
-        }
+        if (cur == null) return;
+        if (jsPosition > 0) progress.setPosition(cur.id, jsPosition);
     }
 
     public void setPlaylist(List<Episode> eps) {
@@ -368,34 +496,33 @@ public class PlayerService extends Service {
     public void playEpisode(Episode ep, int idx) {
         if (ep == null) return;
         File f = FeedStore.audioFile(this, ep.id);
+        if (!f.exists() || f.length() == 0) {
+            lastError = "音频文件不存在: " + f.getAbsolutePath();
+            state = State.ERROR;
+            ensureForeground();
+            notifyListeners();
+            return;
+        }
         streamUrls = null;
         streamUrlIdx = 0;
-        startPlay(ep, idx, f, null);
+        startPlay(ep, idx, "file://" + f.getAbsolutePath());
     }
 
     public void playEpisodeStream(Episode ep, int idx, List<String> urls) {
-        if (ep == null || urls == null || urls.isEmpty()) return;
-        streamUrls = new ArrayList<String>(urls);
-        streamUrlIdx = 0;
-        startPlay(ep, idx, null, streamUrls.get(0));
-    }
-
-    private void startPlay(Episode ep, int idx, final File localFile, final String streamUrl) {
-        if (localFile != null) {
-            if (!localFile.exists() || localFile.length() == 0) {
-                releasePlayer();
-                lastError = "音频文件不存在: " + localFile.getAbsolutePath();
-                state = State.ERROR;
-                ensureForeground();
-                notifyListeners();
-                return;
-            }
-        } else if (streamUrl == null) {
+        if (ep == null || urls == null || urls.isEmpty()) {
+            lastError = "没有可用的音频地址";
+            state = State.ERROR;
+            notifyListeners();
             return;
         }
+        streamUrls = new ArrayList<String>(urls);
+        streamUrlIdx = 0;
+        startPlay(ep, idx, streamUrls.get(0));
+    }
+
+    private void startPlay(Episode ep, int idx, String url) {
+        if (ep == null || url == null) return;
         savePosition();
-        releasePlayer();
-        handler.removeCallbacks(ticker);
         if (playlist.isEmpty() || idx < 0 || idx >= playlist.size()
                 || !playlist.get(idx).id.equals(ep.id)) {
             boolean found = false;
@@ -412,127 +539,29 @@ public class PlayerService extends Service {
             }
         }
         index = idx;
+        currentUrl = url;
         lastError = "";
+        jsPosition = 0;
+        jsDuration = 0;
         state = State.PREPARING;
         requestFocus();
         if (session != null) session.setActive(true);
         ensureForeground();
         updateSession();
         notifyListeners();
-        try {
-            final MediaPlayer player = new MediaPlayer();
-            mp = player;
-            player.setAudioAttributes(new AudioAttributes.Builder()
-                    .setUsage(AudioAttributes.USAGE_MEDIA)
-                    .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
-                    .build());
-            player.setWakeMode(getApplicationContext(), PowerManager.PARTIAL_WAKE_LOCK);
-            if (localFile != null) {
-                // Pass a file descriptor opened in our own process: system mediaserver
-                // cannot always open app-private paths on Android 10+ (scoped storage).
-                try {
-                    audioStream = new FileInputStream(localFile);
-                    player.setDataSource(audioStream.getFD());
-                } catch (Exception fdErr) {
-                    log("FD 数据源失败，改用路径: " + fdErr);
-                    player.setDataSource(localFile.getAbsolutePath());
-                }
-            } else {
-                player.setDataSource(streamUrl);
-            }
-            player.setOnPreparedListener(new MediaPlayer.OnPreparedListener() {
-                @Override
-                public void onPrepared(MediaPlayer m) {
-                    if (m != mp) return;
-                    try {
-                        lastError = "";
-                        int dur = m.getDuration();
-                        long pos = progress.getPosition(ep.id);
-                        if (pos > 1000 && pos < dur - 3000) {
-                            m.seekTo((int) pos);
-                        }
-                        m.start();
-                        applySpeed();
-                        state = State.PLAYING;
-                        handler.removeCallbacks(ticker);
-                        handler.postDelayed(ticker, 5000);
-                        ensureForeground();
-                        updateSession();
-                        notifyListeners();
-                    } catch (Exception e) {
-                        lastError = "开播失败: " + e.getClass().getSimpleName() + " " + e.getMessage();
-                        state = State.ERROR;
-                        ensureForeground();
-                        notifyListeners();
-                    }
-                }
-            });
-            player.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
-                @Override
-                public void onCompletion(MediaPlayer m) {
-                    if (m != mp) return;
-                    progress.setPosition(ep.id, m.getDuration());
-                    handler.removeCallbacks(ticker);
-                    if (index + 1 < playlist.size()) {
-                        Episode next = playlist.get(index + 1);
-                        File nf = FeedStore.audioFile(PlayerService.this, next.id);
-                        if (nf.exists() && nf.length() > 0) {
-                            playEpisode(next, index + 1);
-                            return;
-                        }
-                    }
-                    state = State.ENDED;
-                    ensureForeground();
-                    updateSession();
-                    notifyListeners();
-                }
-            });
-            player.setOnErrorListener(new MediaPlayer.OnErrorListener() {
-                @Override
-                public boolean onError(MediaPlayer m, int what, int extra) {
-                    if (m != mp) return true;
-                    lastError = streamUrl != null
-                            ? ("流媒体错误 what=" + what + " extra=" + extra + " url=" + streamUrl)
-                            : ("播放器错误 what=" + what + " extra=" + extra + " size=" + localFile.length());
-                    releasePlayer();
-                    if (streamUrl != null && streamUrls != null && streamUrlIdx + 1 < streamUrls.size()) {
-                        streamUrlIdx++;
-                        final String next = streamUrls.get(streamUrlIdx);
-                        handler.post(new Runnable() {
-                            @Override
-                            public void run() {
-                                startPlay(ep, index, null, next);
-                            }
-                        });
-                        return true;
-                    }
-                    state = State.ERROR;
-                    ensureForeground();
-                    updateSession();
-                    notifyListeners();
-                    return true;
-                }
-            });
-            player.prepareAsync();
-        } catch (Exception e) {
-            lastError = "创建播放器失败: " + e.getClass().getSimpleName() + " " + e.getMessage();
-            releasePlayer();
-            state = State.ERROR;
-            ensureForeground();
-            updateSession();
-            notifyListeners();
-        }
+
+        long pos = progress.getPosition(ep.id);
+        long durMs = ep.durationSec * 1000L;
+        if (durMs > 0 && pos >= durMs * 95 / 100) pos = 0;
+        jsPosition = pos;
+        js("playAudio(" + jsStr(url) + "," + (pos / 1000.0) + "," + speed + ")");
     }
 
     public void pause() {
-        if (mp != null && state == State.PLAYING) {
+        if (state == State.PLAYING || state == State.PREPARING) {
             savePosition();
-            try {
-                mp.pause();
-            } catch (Exception ignored) {
-            }
+            js("pauseAudio()");
             state = State.PAUSED;
-            handler.removeCallbacks(ticker);
             abandonFocus();
             ensureForeground();
             updateSession();
@@ -541,26 +570,23 @@ public class PlayerService extends Service {
     }
 
     public void resume() {
-        if (state == State.PAUSED && mp != null) {
+        if (state == State.PAUSED) {
             requestFocus();
-            try {
-                mp.start();
-                applySpeed();
-                state = State.PLAYING;
-                handler.removeCallbacks(ticker);
-                handler.postDelayed(ticker, 5000);
-                ensureForeground();
-                updateSession();
-                notifyListeners();
-            } catch (Exception e) {
-                state = State.ERROR;
-                notifyListeners();
-            }
+            state = State.PLAYING;
+            js("resumeAudio()");
+            ensureForeground();
+            updateSession();
+            notifyListeners();
         } else if (state == State.ENDED || state == State.ERROR) {
             Episode cur = getCurrent();
             if (cur != null) {
                 progress.clear(cur.id);
-                playEpisode(cur, index);
+                if (streamUrls != null && !streamUrls.isEmpty()) {
+                    streamUrlIdx = 0;
+                    startPlay(cur, index, streamUrls.get(0));
+                } else {
+                    playEpisode(cur, index);
+                }
             } else if (!playlist.isEmpty()) {
                 progress.clear(playlist.get(0).id);
                 playEpisode(playlist.get(0), 0);
@@ -571,22 +597,19 @@ public class PlayerService extends Service {
     }
 
     public void toggle() {
-        if (state == State.PLAYING) pause();
+        if (state == State.PLAYING || state == State.PREPARING) pause();
         else resume();
     }
 
     public void seekTo(int ms) {
-        if (mp == null) return;
-        try {
-            int dur = mp.getDuration();
-            int pos = Math.max(0, dur > 0 ? Math.min(ms, dur) : ms);
-            mp.seekTo(pos);
-            Episode cur = getCurrent();
-            if (cur != null) progress.setPosition(cur.id, pos);
-            updateSession();
-            notifyListeners();
-        } catch (Exception ignored) {
-        }
+        Episode cur = getCurrent();
+        if (cur == null) return;
+        int pos = Math.max(0, ms);
+        jsPosition = pos;
+        progress.setPosition(cur.id, pos);
+        js("seekAudio(" + (pos / 1000.0) + ")");
+        updateSession();
+        notifyListeners();
     }
 
     public void skipBy(long deltaMs) {
@@ -611,7 +634,7 @@ public class PlayerService extends Service {
 
     public void setSpeed(float s) {
         speed = s;
-        if (state == State.PLAYING) applySpeed();
+        js("setRate(" + s + ")");
         updateSession();
     }
 
@@ -629,24 +652,11 @@ public class PlayerService extends Service {
     }
 
     public long getPosition() {
-        if (mp != null) {
-            try {
-                return mp.getCurrentPosition();
-            } catch (Exception ignored) {
-            }
-        }
-        Episode cur = getCurrent();
-        return cur != null ? progress.getPosition(cur.id) : 0L;
+        return jsPosition;
     }
 
     public long getDuration() {
-        if (mp != null) {
-            try {
-                int d = mp.getDuration();
-                if (d > 0) return d;
-            } catch (Exception ignored) {
-            }
-        }
+        if (jsDuration > 0) return jsDuration;
         Episode cur = getCurrent();
         return cur != null ? cur.durationSec * 1000L : 0L;
     }

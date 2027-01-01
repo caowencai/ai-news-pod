@@ -239,6 +239,12 @@ public class MainActivity extends Activity implements PlayerService.Listener {
             public void run() {
                 renderList();
                 updateUi();
+                if (service != null && service.getState() == PlayerService.State.ENDED) {
+                    int next = service.getIndex() + 1;
+                    if (next < episodes.size()) {
+                        playEpisode(episodes.get(next), next);
+                    }
+                }
             }
         });
     }
