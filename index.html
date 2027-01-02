@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早晚报</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0f172a; color: #e2e8f0; font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  header { display: flex; gap: 16px; align-items: center; padding: 24px; border-bottom: 1px solid #1e293b; }
+  header img { width: 72px; height: 72px; border-radius: 12px; }
+  h1 { margin: 0; font-size: 24px; }
+  main { max-width: 820px; margin: 0 auto; padding: 16px; }
+  .ep { padding: 16px; margin: 12px 0; background: #1e293b; border-radius: 12px; }
+  .ep h2 { margin: 0 0 4px; font-size: 18px; }
+  .ep .meta { color: #94a3b8; font-size: 13px; margin-bottom: 8px; }
+  audio { width: 100%; }
+  details { margin-top: 8px; color: #cbd5e1; font-size: 13px; white-space: pre-wrap; }
+  a { color: #7dd3fc; }
+</style>
+</head>
+<body>
+<header>
+  <img src="cover.jpg" alt="cover">
+  <div><h1>AI 早晚报</h1><div style="color:#94a3b8">每天 06:00 / 18:00 更新</div></div>
+</header>
+<main id="list">加载中…</main>
+<script>
+function fmt(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+  return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(x).padStart(2,'0');}
+fetch('episodes.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const el=document.getElementById('list'); el.innerHTML='';
+  if(!d.episodes||!d.episodes.length){el.textContent='暂无节目';return;}
+  for(const ep of d.episodes){
+    const div=document.createElement('div'); div.className='ep';
+    div.innerHTML='<h2></h2><div class="meta"></div><audio controls preload="none"></audio><details><summary>节目内容</summary></details>';
+    div.querySelector('h2').textContent=ep.title;
+    div.querySelector('.meta').textContent=ep.date+' · '+fmt(ep.duration_sec);
+    div.querySelector('audio').src=ep.audio;
+    div.querySelector('details').textContent=ep.description||'';
+    el.appendChild(div);
+  }
+}).catch(e=>{document.getElementById('list').textContent='加载失败：'+e;});
+</script>
+</body>
+</html>

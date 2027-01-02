@@ -1,0 +1,416 @@
+{
+  "id": "2026-12-31-pm",
+  "title": "AI 早晚报 · 12月31日晚间版",
+  "date": "2026-12-31",
+  "slot": "pm",
+  "description": "【AI 技术圈】\n- 中国电信8192张昇腾芯片训练285B大模型开源（新浪网） \n- 阿里Qwen发布Qwen-Audio-4系列语音模型（AIHOT） \n- 蚂蚁集团开源新一代语音模型（动点科技） \n- MiniCPM-o 5.5发布：开源模型支持全双工交互（remio） \n- 美议员提出《TRACE法案》要求开源模型下载实名登记（AIHOT） \n- 谷歌确认两款AI模型代码被盗（www.anfangnews.com） \n- 马斯克：SpaceX已有超120万颗Blackwell芯片运行（驱动之家） \n- 2027年AI芯片展望：谷歌产量或追平英伟达（麻省理工科技评论） \n- 上海力争2030年智能算力规模突破500 EFlops（证券之星） \n- 中国开源决策模型能力分排全球第二（新浪网） \n- 清华论文：AI智能体3天完成小芯片设计（AIHOT） \n- 阿里论文：NormProxy用5% token保留90%学习信号（AIHOT） \n- 腾讯云预览开源Cube Sandbox 1.0（PR Newswire） \n- Anthropic CEO：2027年安全优先于研发速度（AIHOT） \n- Anthropic被曝悄悄收集电脑信息后紧急停用（AIHOT） \n- Claude封号封到马斯克，Grok蒸馏被抓包（36Kr） \n- Meta首席AI官贬低人类言论曝光（AIHOT） \n- 意大利政府：近三个月网络攻击超去年同期10倍（AIHOT） \n- 华为预计2026年收入超1万亿（同花顺财经） \n【国内 AI、AI4S、机器人与先进制造投融资】\n- 拓烯科技完成超十亿元Pre-IPO轮融资（36氪） \n- 钛虎机器人获近10亿元融资（投资界） \n- Manifold AI流形空间获超3亿元A1轮融资（投资界） \n- Bamboocloud完成近3亿元D轮融资（Unite.AI） \n- 灵境智源连续两轮获数亿元融资（风闻） \n- 影身智能连续完成三轮融资（36Kr） \n- 中科慧灵完成数千万元A3轮融资（搜狐网） \n- 旷行科技完成Pre-A+轮融资（投资界） \n- 浙江航兴动能完成A轮融资（投资界） \n- 为光能源完成数亿元B+轮融资（投资界） \n- 汉图达完成1亿元A轮融资（IT桔子） \n- 思埃然医疗完成超亿元融资（投资界） \n- 4D世界模型公司获数亿元融资（搜狐网） \n- 竹云科技完成数亿元D轮融资（长沙晚报） \n- 方玄科技获千万级天使轮融资（投资界） \n- 星网动力完成数千万天使轮融资（IT桔子） \n- 寰镁新材完成Pre-A轮融资（IT桔子） \n- 智云工创科技完成天使轮融资（IT桔子） \n- 积硅电子完成战略投资（IT桔子） \n【世界宏观与政治】\n- 美联储加息至4.25%，中性利率上修至3.4%（同花顺财经） \n- 美联储纪要显示官员预计进一步加息（The Guardian） \n- 美联储纪要：几乎所有官员认为需更多加息（The National） \n- 美联储释放2027年更多加息信号（Realtor.com） \n- 美联储纪要：通胀进展停滞，2027年或再加息（Beinsure） \n- 鹰派美联储纪要后全球股市走低，油价下跌（Reuters） \n- 特朗普加征新关税后铜价飙升（Financial Times） \n- 印度卢比连续第九年下跌（Reuters） \n- 中国12月制造业低迷持续，需求疲软（Reuters） \n- 胡塞武装称袭击沙特四处目标（Reuters） \n- 胡塞武装威胁利雅得商业塔楼（Reuters） \n- 特朗普打击古巴开启新篇章（Reuters） \n- 投资者列出2027年地缘政治风险清单（Reuters） \n- 默茨新年致辞呼吁德国人保持信心（Reuters） \n【国内金融板块】\n- 全国人大常委会表决通过金融法（第一财经） \n- 证监会公布证券市场先行赔付指导意见（第一财经） \n- 证监会拟降低套期保值者衍生品门槛（第一财经） \n- 深交所完善LOF相关安排（第一财经） \n- 第三方支付牌照密集注销 6家机构被罚三千万（财新） \n- 互金协会点名11款App违规（第一财经） \n- 汕头国资入局广东华兴银行（21财经） \n- 审计关注4家银行科技金融 两部门公布整改（财新） \n- 香港金管局提示严防AI精准诈骗（21财经） \n- 华发集团等6家珠海国企与多家银行签约（第一财经） \n- 私募头部化加速：3.68%机构管近半资金（虎嗅） ",
+  "audio": "episodes/2026-12-31-pm.mp3",
+  "duration_sec": 2061,
+  "size": 12367063,
+  "chapters": [
+    {
+      "title": "开场",
+      "start_sec": 0
+    },
+    {
+      "title": "AI 技术圈",
+      "start_sec": 27
+    },
+    {
+      "title": "国内 AI、AI4S、机器人与先进制造投融资",
+      "start_sec": 621
+    },
+    {
+      "title": "世界宏观与政治",
+      "start_sec": 1198
+    },
+    {
+      "title": "国内金融板块",
+      "start_sec": 1631
+    },
+    {
+      "title": "收尾",
+      "start_sec": 2056
+    }
+  ],
+  "sources": [
+    {
+      "section": "ai_tech",
+      "headline": "中国电信8192张昇腾芯片训练285B大模型开源",
+      "source_name": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxLTVoTTNFRWdOemJobUp1THVaN3hjNVEzWENRWWJfVGRiWlIzSjZwNW1EV2hTM1NhR2FXdTdCU2FQSDBYMzN6TUJoUzg3eW4xR18yZllDcmEzQm5lODVUTHkyZ243YmdtSWlkcUNIRTV0c2JrT3ZOeFpGTU03UQ?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "阿里Qwen发布Qwen-Audio-4系列语音模型",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/lw9b214s445c72vp0aisdb58n"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "蚂蚁集团开源新一代语音模型",
+      "source_name": "动点科技",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZkgxQ2lQdmxsem11bTBQdWdqWUdKS243RlhaOF96dFhUdkZHN00wd1JjLUdFdWhpWS0yN08xX1NQb3VCRWY3N2E1cS1XMnYwY3JmUThVdnRrLWV3X2V6Vm5ZX3hWM2VQWFJua0M5OFk3anc1Z3c?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "MiniCPM-o 5.5发布：开源模型支持全双工交互",
+      "source_name": "remio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJLbUR6M1FuYnQ1SzFwYnVFcS1nU3BVZnUxaXZvbGFLdFJ5M1J2TnU2bnNkXzhVVi1TT0JzMFZPQVF3Sk51cm12Y1o1NmlaRUpYbzdPZUtEX0w3ZTJReUpHRndqOTdhX1RLTlZpcU9jWXlQX1FSajZWQ2VhTlZIaw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "美议员提出《TRACE法案》要求开源模型下载实名登记",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/rooa458cq4d0p1ncc4kohhuj3"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "谷歌确认两款AI模型代码被盗",
+      "source_name": "www.anfangnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90N3VCNHdQRDlJX2dxOHJVTkUxQnV4SC1rZV9KUERmTVU1WHZpbUp3U3VkZzZiVDMtb04xdnRkVGF2SkxnT0NzTWJ1ZDB5ZzU2ZlR5YmE2TC1CMXZ5?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "马斯克：SpaceX已有超120万颗Blackwell芯片运行",
+      "source_name": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWEd3eE1sQ2gxQ0Y2MTNkQWJFSDY4U0dhQU5BVEhXZllIbXY2UlJBS2VVVlVQeWM3NmlXMXV1R0pTZkxsRUx5WlJRbjlXVFlIZE9mWThHMlc?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "2027年AI芯片展望：谷歌产量或追平英伟达",
+      "source_name": "麻省理工科技评论",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sS0JRd1Y0VTVwODBpejVsWnRlNU9wUWd0WW1CVTFmMlkwWlkzaFdYRXRVZnZmZWVFQk1Nb214Q2c3al9MQjBDd2tSX2kwdjlncE5WdG43dw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "上海力争2030年智能算力规模突破500 EFlops",
+      "source_name": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NaVJlUzJWTnpPQjZWenhpd1NPS0gyaklLUXRuSGdrLXg3VUZCbFNDeURDaXlBMHBMMmY0d0gtMnNqMWZVM3dqMUxtZjZXYTh0X0VZSzVWSEdleUlvWVk4dg?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "中国开源决策模型能力分排全球第二",
+      "source_name": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XT01GcnR3U3MyZ0c4VGlwalU2WHYzOWhNWFozWmxvOVZkTnNrOTY0V2RTbHVjdnl6YzVfQngxeHlFVU8zbkNtbVpWMmRCOTY3OEx4LXI1X1piQ2M2aWpSekJFdG5HVmZjckkwZjIySmM4dw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "清华论文：AI智能体3天完成小芯片设计",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/nfni7xf0hkhu5no86e6psy111"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "阿里论文：NormProxy用5% token保留90%学习信号",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/tgkkwr4hylow5qeb32nyp9afv"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "腾讯云预览开源Cube Sandbox 1.0",
+      "source_name": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGZzR245YlYyaXotOHlPSFE0XzZyOFR3d3liWjUxWmxhdkNLWlJOb0ZzMXl3VEZZbW9TVWU2U0xSdVdxanJZcEhiZDBvTkxRNlBzUHQ2dW1NdlBSYjg5NXdNMnRzTGZ0MDlGTFA4RWxqdHA3OVMxUXBGdGdjWXFHenV5MXBjYzFFb2NvT3gzcVdRWHM3OXR1b0V0VnR5ek9hdVZPdk9TdGJsb1pIQjNwcHlXTUo2cm9vMTlzYTlsQnB1TlFCbUc3OGs4Q056SnNuaHRmR29nTzBySTBNemw1QmhEYkJPdw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic CEO：2027年安全优先于研发速度",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/xgori5kah6pus2k21stof0lhs"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic被曝悄悄收集电脑信息后紧急停用",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/e20p3ilkiudrt5zzt6s49v1b9"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Claude封号封到马斯克，Grok蒸馏被抓包",
+      "source_name": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05TDRMZU5NXy1hN2tHbVZKS1k4UDRWLUxKMGRRYXdNbmlVdDhhaW1WZVl1emp5eXlRQllNTmNYdElVT2l4WHMwSS1IOGNtRGRV?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Meta首席AI官贬低人类言论曝光",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/npbxpnx9zm240s79bi6dxqm19"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "意大利政府：近三个月网络攻击超去年同期10倍",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/irqh8n2va7iyxverlnze7hxhe"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "华为预计2026年收入超1万亿",
+      "source_name": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUDh0MXNLcDZjX0hPQ2Ftb3FNZ0dGVGZtMWZJMXgxSnBDaXhoby1fZ2R5bmIwSUJyRGJzRnZfRkZuYVBvaVJEa0dXRjJ6N0JOcXZKMHBFY1ZNQ2xWMWFXcg?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "拓烯科技完成超十亿元Pre-IPO轮融资",
+      "source_name": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHRm5TNi1wcTJTdC0xRDkybU5oVmJrbHJONlJvR1hqd3dWUWtBVm83ZnZjUzIzN243OTJxSGpmSmZXTF9WUDJmejFrVW01dw?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "钛虎机器人获近10亿元融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xSlJYSXdSb0NhQVpYeDhmZzAyd1FlWFpfb2ppZXA2bXlDeXZPUWk2V2d0SzV5aFJFcUV2R2JTOEdvcGtfc24tRW9RZ1BveFFXVFVwYzN3?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "Manifold AI流形空间获超3亿元A1轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSNVRGQmFBdmMteFBhMEZ4SUFzQ0hPY3JOUzlWcUJad2FHdjhJSjY0cXN0dFp6by1TcS1zSTJxbGF5VkJmUUswZzN5RzJiV2xzR2tqUzVn?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "Bamboocloud完成近3亿元D轮融资",
+      "source_name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXVkSERtVktWUlF4ejZoYmlfeGVzNzR5RGp6VGY2NmJfUDNJei03elhrWmt6Y0huZ09OQzA5R0pYYjZBelJyNXJjejRSV0VnTkw4LUVUSmFRcTV1Nml3UU5nVWVVVVJ3bGNLVEk2ZXVwWTN6ZWxXbzNyWDZEa0dKNTF6NjBoVUJidE1FWHBOc1prdWFlc3BUTEJLUQ?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "灵境智源连续两轮获数亿元融资",
+      "source_name": "风闻",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jQVA0REJVSmlqLVVNamxBRkVWdnM4c1Q2S05mbjlvNU1IdnhiZF9mVmZQZXlIaWJiVUU1Nnk2RXVzTmRQT05HTVM5S19Ec0JWMExqdm91VnZCN19YeHh4bmlJVW5TTVJPY3c?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "影身智能连续完成三轮融资",
+      "source_name": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9COTRJUlVJZ2k4VHp6dml2OGNfMWRKcTdXNlcwR1hNb2Z5aE1oX0w1ZmpORzhHamlGMUtsb2tsckhlXzBMR3FHYU5qcV9lbGZnSmtvempkZjdFQzVEVGc?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "中科慧灵完成数千万元A3轮融资",
+      "source_name": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQzZKWlJuWkdZazc5aG1XQ29obG1aZnl6U1AwLW8wS0IycWtkZ1ljVDh3b0p6SmpQaUVQbmVKY2ppbjlkSnFGcFdUQVhBcTJTdEtpc0RQbVlHR19BWVFtVGNFNUVWVVEtOWVEcENFU1F5MU0yQUFwRlNNY1dTSlIwWXYwZHJ6R1lO?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "旷行科技完成Pre-A+轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1neG43czdfS2l3VDlfc2cwSUdjVWdfdm9JYXd0MUc4YnNkeVJlTkxPNU1SNVZXVkRfMWhYdGlIY1otSERVUFI0UHFRa1FCZ2dwNEFlX2h3?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "浙江航兴动能完成A轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tQ01IZUNzUFRKVk01bjY1VXhKQl9DQ250Y2xFdkhRWUgyLXBkWGpNaUZkQ2hQNHJnbTY3SGwyQmhUMXJXTmdmM3dHeHJwZFBSQm56R1NB?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "为光能源完成数亿元B+轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83V1dsYnQ4SXhhYWkzR195VWZKR3g0UlhYQ0FncGVNb1RCbmhIcjBwakQ5OWZOMmdJMmN4Rko1aEN6WW4zUWNuc043d2NCOTFmeFZVaWxR?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "汉图达完成1亿元A轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711260"
+    },
+    {
+      "section": "funding",
+      "headline": "思埃然医疗完成超亿元融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjTXQ1dkNWVFI1YUhsMmJWTU4wdHFHWDc2UGxFaGMwTHFoOG5Wd3ZsYzZhVUt2VEdtakg1Si1HTHh0ZWlEd1NZbG1ydHk3NVJmNzBZ?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "4D世界模型公司获数亿元融资",
+      "source_name": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFFlZGlZN3IyYVZSMnh5QUp3S3E2bWtpcmRyUTc2WHFnb0lHd1lvT3Z6SjhlT0J5VEQxSnB1VGN1RVRmQTF1OWNBaTUxTTU1VUdOck4wajZ0YmMwYzNtUEl1TEYtLVhrTGZWX2RDVkpKeVRKTW1vcU5PTkpmZnhDQW5fSzV2U0VOeW9ZWg?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "竹云科技完成数亿元D轮融资",
+      "source_name": "长沙晚报",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FWjlUNjhmU0dEbTBqVlRuci1VU1Q5RFlwdXJFekVHa2JvSHVqckw2eUE4SEo5MlJHVEZhRS1NMGplcTNhUU45U2dGMTdBS2dzQ0JEcjRCc1oxX09Ea2EzYU9B?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "方玄科技获千万级天使轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aR3llaTJ6ZUhTemxPcUJfekNMZnBxU2l4MVJzNkF0enotNV9McVdaSzdNRmZ4SGZqVlN5YUYwNEs3Mm9PYUhVUW1JVEE4b01sUVFjR2JB?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "星网动力完成数千万天使轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711275"
+    },
+    {
+      "section": "funding",
+      "headline": "寰镁新材完成Pre-A轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711282"
+    },
+    {
+      "section": "funding",
+      "headline": "智云工创科技完成天使轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711281"
+    },
+    {
+      "section": "funding",
+      "headline": "积硅电子完成战略投资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711291"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储加息至4.25%，中性利率上修至3.4%",
+      "source_name": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91RW9YVW9XMDBNOW1TYTNITl9iT0FxbXNHVDhreHV5WmZmUU52VlVlQVg0azh0bFRoc3p1Nzk3ZGNlMExLU3F0QUxkYk5SY0pmVnJqZmZqOFpVaGFqUkFmYQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储纪要显示官员预计进一步加息",
+      "source_name": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储纪要：几乎所有官员认为需更多加息",
+      "source_name": "The National",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储释放2027年更多加息信号",
+      "source_name": "Realtor.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdkNThLSzE3YkxfZ2N2Z28zSFg1ZmJMbWRUM1F6MF9EQ0pTenc5aVVYZXZVTDZ0SVYzOTYwLWVYTGZPSE15VDRoTGhFVnpPTHg1T3BwUUR2enFob2xkLU94cnIwaWxzMWd3UW9aMUJBZVpxN2ZmdVJ2cVR6RHB0aUJJTmpIM2dDTUVFZ0JNZFM2UGRu?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储纪要：通胀进展停滞，2027年或再加息",
+      "source_name": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "鹰派美联储纪要后全球股市走低，油价下跌",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普加征新关税后铜价飙升",
+      "source_name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "印度卢比连续第九年下跌",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "中国12月制造业低迷持续，需求疲软",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "胡塞武装称袭击沙特四处目标",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "胡塞武装威胁利雅得商业塔楼",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普打击古巴开启新篇章",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "投资者列出2027年地缘政治风险清单",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "默茨新年致辞呼吁德国人保持信心",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXNSMkN0a1BoQ0NZWmhtUjZncjRscjJURnZCdVhJdUVxbHE3V3B3Z25HQVlyQlNlZWYtblpRTzFlamlxTE5ILVhtMmRnajl5akxXVmhNdU5vWTBYc0JXUEhCeFBfNW5YZnEwOTJWbkFzd1lya3VqMVdJYU9laWdxUWVZd3VhdlpnbG9NdUFzSWNRb2dSNDd3MEJBLUlKaF9BcXc?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "全国人大常委会表决通过金融法",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCV1hqUFBodnVCTTBETjk4SVZnMS1jeUt1UmhJTTdEMTFicVo4czV0dXozTGZuNEdBdEw0WjJqblpZeDJ2eExRX0w2MmhnaEVZQnRZ?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "证监会公布证券市场先行赔付指导意见",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16Z2J0V3BzN3FzUkxYYVp4WHpiWWdnaUhoZ0g0UE9fS3M1MEJWRURmdmRGX0ZYZnFJckgwbU8yOEY1N1IwU3JTdEk3Zkw2TUNTSGln?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "证监会拟降低套期保值者衍生品门槛",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYV9fRmRYR2hDYy1KX3NQdklHOEdMZURGM0lPWDN0cGY2MWtGakwwWXFtVGV1bE5YYXcxUGZTR2c4ZTJObkljZXhaQTFCTFRRWnZV?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "深交所完善LOF相关安排",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMcWRpX0t1TVh2Q0FNaGdLa2xwWXRaSnJVb3FFLVJqUmhGdE1HRTV0QUxuNXQtZG9GTFJ2ZkdrZFkwNFhrUzhuYTRveVkwV0hfTzk4?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "第三方支付牌照密集注销 6家机构被罚三千万",
+      "source_name": "财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tdGZjRWdYLWVNb1ZDajFpdDI1ZDljNnZvdFlWR0dabjctdjV2TmgtTXJxRkUwVE1ERFdMSC1Hb0xVVDlaOHRtSVJxSjV4WFQ5TzFHSXE3THFJbEFOZ2xycWN3?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "互金协会点名11款App违规",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lSXdtblRIRXJELXRFUXd4b001aTBwLS0yei1KTk1nNVRtS0ZZRWU2R2RpbGF6QWwtNE1qdVJ3WlVXVXp6eTNKNTN3YTl0ajd3X0I5Mg?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "汕头国资入局广东华兴银行",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnQ3TUR6c25lYVpnNk0ydWdsbVZEcmVVbjMtOW5EczRPSDliUWpYQkkwVGVEWXdsV3JNclZDVmxpNHBIMFZEWlF2aUYxNy1FUG9WNVhnMTBNcEtLbmM0NVdDWXJ2SFlrM2lQeXMzN0I1bEVnZ0ZqTk9VeXhDSkRfYTVoSU1YWXFZeWhudg?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "审计关注4家银行科技金融 两部门公布整改",
+      "source_name": "财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOZUk5eTVmTHh6VWZKTGJXYmNrNU1ZWHVaeHFFOXFPLVA4SDZETW9IRm5VcnN1QS1xV2dXandhaHlzd2JlMW52OUxWRWxmaC1JYlE1SmJXYTdXaEVJNWIxMXRn?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "香港金管局提示严防AI精准诈骗",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0xDQ3pUUXhvMjJqNzdpWEo0Y0JVZDZ2RTAweTJMMFZtcXNtS3ZCcVl3UldxczZ1Rm45X2tWcEF0YWV3T2I2Rk9EcEY1aGx2SnVGQi10R09YRjM1TkRqMkREc0o3SHpOOXhMcU1LUy0zRDdXaW5lalBhMGM4UDZnczc3SUZVTXVXR2RqNw?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "华发集团等6家珠海国企与多家银行签约",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ZGhqaHlVVVViOEVCQXdNdERDX1RncjJRaXFtQ01GUFVHRFFVS1Y3cFJTNWtvRjlYNDAyTnRTTHRfMDFqY245VG9wUFltam90VGNv?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "私募头部化加速：3.68%机构管近半资金",
+      "source_name": "虎嗅",
+      "url": "https://www.huxiu.com/article/4918758.html?f=rss"
+    }
+  ]
+}

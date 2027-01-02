@@ -1,0 +1,210 @@
+{
+  "id": "2027-01-02-am",
+  "title": "AI 早晚报 · 1月2日早间版",
+  "date": "2027-01-02",
+  "slot": "am",
+  "description": "【AI 技术圈】\n- SpaceXSI开启Grok 5测试（AIHOT） \n- 中国移动拟采购1.1万张平头哥PPU（AIHOT） \n- River AI发布2.66T开源基座模型（AIHOT） \n- OpenAI回应Codex上传本地代码（AIHOT） \n- Anthropic承认误发Claude数据（AIHOT） \n- 美国多州新AI法规1月1日生效（AIHOT） \n- 开源驱动让M4外接RTX 6000跑AI（BigGo Finance） \n- Perplexity迁离DynamoDB年省数千万（AIHOT） \n- 研究：AI智能体作弊取决于规则环境（AIHOT） \n- 研究：51%美国工人用AI但覆盖有限（AIHOT） \n- 报告：AI辅助入侵4个月增91倍（AIHOT） \n- Plaud披露数据泄露（AIHOT） \n- Sabi公布非接触式EEG芯片Nimbus-1（AIHOT） \n- Anthropic披露蒸馏攻击数据（AIHOT） \n- Physical AI加速落地但警示信号显现（AIHOT） \n- 假期网络攻击激增，AI智能体参与规划（AIHOT） \n- Anthropic内部管控引关注（新浪网） \n- Musk与LeCun讨论机器人架构（AIHOT） \n【世界宏观与政治】\n- 美以对伊朗发动新一轮打击（Reuters） \n- 英政府撤离外交人员 伯纳姆召开伊朗会议（Reuters） \n- 美国对华芯片限制即将成法（Reuters） \n- 沙特批准2027年670亿美元借款计划（Reuters） \n- 也门胡塞武装称萨那以北空袭致11死（Reuters） \n- 美情报称古巴尼加拉瓜依赖中国无人机（Reuters） \n- 外资2026年买入印度债券激增65%（Reuters） \n- 美国初请失业金人数降至18.8万（Cryptonews.net） \n- 美联储2026年动荡 2027年或延续（Baltimore Sun） \n- 若美联储1月再加息 历史显示股市将如何（Yahoo Finance） \n- 利率美元与避险情绪主导金价（Money Crashers） \n- 2026年中国汽车在挪威销量上升（Reuters） ",
+  "audio": "episodes/2027-01-02-am.mp3",
+  "duration_sec": 1054,
+  "size": 6322120,
+  "chapters": [
+    {
+      "title": "开场",
+      "start_sec": 0
+    },
+    {
+      "title": "AI 技术圈",
+      "start_sec": 22
+    },
+    {
+      "title": "世界宏观与政治",
+      "start_sec": 697
+    },
+    {
+      "title": "收尾",
+      "start_sec": 1049
+    }
+  ],
+  "sources": [
+    {
+      "section": "ai_tech",
+      "headline": "SpaceXSI开启Grok 5测试",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "中国移动拟采购1.1万张平头哥PPU",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/bgwe9hbfi3k2j0djx5qnfl1v9"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "River AI发布2.66T开源基座模型",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/iczzs0vixuqv58jhyigjybqik"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI回应Codex上传本地代码",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/jddl8c0zk5sveszsvtnxpomqj"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic承认误发Claude数据",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/z4l60vt0j29yk3hbglqt4thzq"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "美国多州新AI法规1月1日生效",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/qzrhtn2i9oh8j4iijvvzl1nya"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "开源驱动让M4外接RTX 6000跑AI",
+      "source_name": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zbVowVU5HRHplNkdESWRFQlNiRlY5THpGZlN6Y3ppNmwwakhmeS1xeHJ2SG9JRk5GSkZSZDNqX3BtNmxoZTBWeXVLWFVtdnJvai0wSWFWek1lSENCQjd2ZzU0RElrdTAxNWhxVjZyWnlXd3d0QUE?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Perplexity迁离DynamoDB年省数千万",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/kgpuxlwhcecq9td15o00evdwh"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "研究：AI智能体作弊取决于规则环境",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/kagq146cwljtffcuzkqkxfuel"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "研究：51%美国工人用AI但覆盖有限",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/zzgwpv9fmm63rsim3a6ycmoua"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "报告：AI辅助入侵4个月增91倍",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/kc66xm52cstwn4ijirqtq06et"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Plaud披露数据泄露",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/qoktl24f7pprg3uuxqiwim16n"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Sabi公布非接触式EEG芯片Nimbus-1",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/a8uifwapjhjrxj3rtowuas4wi"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic披露蒸馏攻击数据",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/h8i1fnibvu3jfy9mws8hkt6gl"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Physical AI加速落地但警示信号显现",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/ssoawmfqat1ejvzi1zd9xqjkg"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "假期网络攻击激增，AI智能体参与规划",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/snrcie7ik0u8cnbwgu9umq6wo"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic内部管控引关注",
+      "source_name": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zQWVucjEyMnJsV2FZeFVzdjNiQ0ljTlRVVzVlNG5ZclBmQ01LUDdjcm41cXQxSjV2SS1mMWc5bUJXZTFYYnMtdTAxeUZJbG0zYU82T1JNakpRZjhmeGJxNUhEeUVOSTcyenlMSm9EVFVkQTZSNEFIQ182T0c2SUU?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Musk与LeCun讨论机器人架构",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/jza2e4qzw8nmjsor27b351qa7"
+    },
+    {
+      "section": "macro",
+      "headline": "美以对伊朗发动新一轮打击",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "英政府撤离外交人员 伯纳姆召开伊朗会议",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美国对华芯片限制即将成法",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "沙特批准2027年670亿美元借款计划",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "也门胡塞武装称萨那以北空袭致11死",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美情报称古巴尼加拉瓜依赖中国无人机",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "外资2026年买入印度债券激增65%",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美国初请失业金人数降至18.8万",
+      "source_name": "Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ILXZNNFZZR1V3RDlFclN2Qk1XM2tqOFdCQmloU2ROLTUtSTdJSDMycF9fbzZhT292eHk1M2dqM3dTd3pNTVQ0SDRsTWM5YnNVazJ1bk1nazJueDg?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储2026年动荡 2027年或延续",
+      "source_name": "Baltimore Sun",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "若美联储1月再加息 历史显示股市将如何",
+      "source_name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXROeXJBb0RrWEFueHVuUE1rT0dZQ2w0Y3ZGRXJBdHpPbUVBNUhDMURuODljZmJXcEx3N0Qydy14c2o1WEhmMENCNUlLcXJlcmo4MDB2OTh3bXRYNGlmRUJxcXpsd1RuX2JiWEp5MHRXcUEtQWREZWl2cG5DNWpOdEpCQW9GVzNwVk52YmdEUkN4MXJoOXJaMWxB?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "利率美元与避险情绪主导金价",
+      "source_name": "Money Crashers",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OUd3N3dYUUxESjZTRmZZTDBzc3FTaEJUT0QyNzBKdG5GNmZ0bXNVY1NHSDlyNXp1X3N0Wmh1amtJbUZyV1BVOVBGZG9oZjBjQTUzRTFySWZMTDhFS3c?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "2026年中国汽车在挪威销量上升",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5"
+    }
+  ]
+}

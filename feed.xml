@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>AI 早晚报</title>
+<link>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/</link>
+<description>每天早晚各一集：AI 技术圈大事、国内 AI/AI4S/机器人与先进制造投融资、世界宏观与政治、国内金融板块。双主播播报，适合通勤收听。</description>
+<language>zh-cn</language>
+<itunes:author>AI 早晚报</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:image href="https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/cover.jpg"/>
+<item>
+<title>AI 早晚报 · 1月3日早间版</title>
+<link>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-03-am.mp3</link>
+<guid isPermaLink="false">https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-03-am.mp3</guid>
+<pubDate>Sun, 03 Jan 2027 06:00:00 +0800</pubDate>
+<description>【AI 技术圈】
+- SpaceXSI发布Grok 5 Beta（AIHOT） 
+- 微软自研芯片性能追平GB300（AIHOT） 
+- 美对华AI芯片出口管制法案生效（AIHOT） 
+- 中国首部人工智能法草案征求意见（虎嗅网） 
+- 前xAI班底初创训出2.66万亿参数开源模型（麻省理工科技评论） 
+- PewDiePie发布开源模型Ajax（Tom's Hardware） 
+- DeepMind公布智能体安全监督测试（AIHOT） 
+- OpenAI让智能体自主研究数学与计算机科学（AIHOT） 
+- OpenAI将于1月14日下线GPT-4o等API（The Defiant） 
+- OpenAI语音模型1月6日停用（Voice Over Herald） 
+- 研究：AI审稿人给编造结果论文打分更高（AIHOT） 
+- 研究：AI建议课题或收窄科学探索（AIHOT） 
+- 研究：聊天中谎报年龄性别难防推断（AIHOT） 
+- inclusionAI发布Qwen3.5合并模型（AIHOT） 
+- Hindsight AI开源智能体团队工具（Pulse 2.0） 
+- Anthropic在美三州试点Claude年龄核验（AIHOT） 
+- 欧盟拟修订版权法保障AI训练报酬（AIHOT） 
+- 实时语音翻译API排名：Gemini 4居首（AIHOT） 
+- AI数据中心企业以补偿平息社区反对（Tom's Hardware） 
+【世界宏观与政治】
+- 美联储自2023年来首次加息（ABC News - Breaking News, Latest News and Videos） 
+- 伊朗发动反击 特朗普誓言推进战争（Reuters） 
+- 特朗普打击伊朗加深与西方盟友裂痕（Financial Times） 
+- 袭击严重扰乱海湾航空出行（Financial Times） 
+- 美以重启对伊打击引发各方反应（Reuters） 
+- 11月就业减少6000 数据与加息考验股市（MoneyWise.com） 
+- 朝鲜经济受俄中关系支撑但收益不均（Reuters） 
+- 孟加拉国冲突致九人死亡（Reuters） 
+- 经济学家对美联储今年是否加息分歧（ABC News - Breaking News, Latest News and Videos） 
+- 特朗普称美联储为最危险敌人（AOL.com） 
+- 比亚迪销量增速创六年最弱（Reuters） 
+【国内金融板块】
+- 法院裁定恒大地产破产（Caixin Global） 
+- 工行副行长张伟武辞任赴进出口银行（21财经） 
+- 陆挺谈后地产与AI时代财政重构（Caixin Global） 
+- 财新周刊关注国资基金退潮（财新周刊） 
+- 财新周刊关注汇源借壳卡壳（财新周刊） 
+- 下周财经日历1月4日至10日（第一财经） </description>
+<enclosure url="https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-03-am.mp3" length="6568820" type="audio/mpeg"/>
+<itunes:duration>1095</itunes:duration>
+<itunes:summary>【AI 技术圈】
+- SpaceXSI发布Grok 5 Beta（AIHOT） 
+- 微软自研芯片性能追平GB300（AIHOT） 
+- 美对华AI芯片出口管制法案生效（AIHOT） 
+- 中国首部人工智能法草案征求意见（虎嗅网） 
+- 前xAI班底初创训出2.66万亿参数开源模型（麻省理工科技评论） 
+- PewDiePie发布开源模型Ajax（Tom's Hardware） 
+- DeepMind公布智能体安全监督测试（AIHOT） 
+- OpenAI让智能体自主研究数学与计算机科学（AIHOT） 
+- OpenAI将于1月14日下线GPT-4o等API（The Defiant） 
+- OpenAI语音模型1月6日停用（Voice Over Herald） 
+- 研究：AI审稿人给编造结果论文打分更高（AIHOT） 
+- 研究：AI建议课题或收窄科学探索（AIHOT） 
+- 研究：聊天中谎报年龄性别难防推断（AIHOT） 
+- inclusionAI发布Qwen3.5合并模型（AIHOT） 
+- Hindsight AI开源智能体团队工具（Pulse 2.0） 
+- Anthropic在美三州试点Claude年龄核验（AIHOT） 
+- 欧盟拟修订版权法保障AI训练报酬（AIHOT） 
+- 实时语音翻译API排名：Gemini 4居首（AIHOT） 
+- AI数据中心企业以补偿平息社区反对（Tom's Hardware） 
+【世界宏观与政治】
+- 美联储自2023年来首次加息（ABC News - Breaking News, Latest News and Videos） 
+- 伊朗发动反击 特朗普誓言推进战争（Reuters） 
+- 特朗普打击伊朗加深与西方盟友裂痕（Financial Times） 
+- 袭击严重扰乱海湾航空出行（Financial Times） 
+- 美以重启对伊打击引发各方反应（Reuters） 
+- 11月就业减少6000 数据与加息考验股市（MoneyWise.com） 
+- 朝鲜经济受俄中关系支撑但收益不均（Reuters） 
+- 孟加拉国冲突致九人死亡（Reuters） 
+- 经济学家对美联储今年是否加息分歧（ABC News - Breaking News, Latest News and Videos） 
+- 特朗普称美联储为最危险敌人（AOL.com） 
+- 比亚迪销量增速创六年最弱（Reuters） 
+【国内金融板块】
+- 法院裁定恒大地产破产（Caixin Global） 
+- 工行副行长张伟武辞任赴进出口银行（21财经） 
+- 陆挺谈后地产与AI时代财政重构（Caixin Global） 
+- 财新周刊关注国资基金退潮（财新周刊） 
+- 财新周刊关注汇源借壳卡壳（财新周刊） 
+- 下周财经日历1月4日至10日（第一财经） </itunes:summary>
+</item>
+<item>
+<title>AI 早晚报 · 1月2日早间版</title>
+<link>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-02-am.mp3</link>
+<guid isPermaLink="false">https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-02-am.mp3</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0800</pubDate>
+<description>【AI 技术圈】
+- SpaceXSI开启Grok 5测试（AIHOT） 
+- 中国移动拟采购1.1万张平头哥PPU（AIHOT） 
+- River AI发布2.66T开源基座模型（AIHOT） 
+- OpenAI回应Codex上传本地代码（AIHOT） 
+- Anthropic承认误发Claude数据（AIHOT） 
+- 美国多州新AI法规1月1日生效（AIHOT） 
+- 开源驱动让M4外接RTX 6000跑AI（BigGo Finance） 
+- Perplexity迁离DynamoDB年省数千万（AIHOT） 
+- 研究：AI智能体作弊取决于规则环境（AIHOT） 
+- 研究：51%美国工人用AI但覆盖有限（AIHOT） 
+- 报告：AI辅助入侵4个月增91倍（AIHOT） 
+- Plaud披露数据泄露（AIHOT） 
+- Sabi公布非接触式EEG芯片Nimbus-1（AIHOT） 
+- Anthropic披露蒸馏攻击数据（AIHOT） 
+- Physical AI加速落地但警示信号显现（AIHOT） 
+- 假期网络攻击激增，AI智能体参与规划（AIHOT） 
+- Anthropic内部管控引关注（新浪网） 
+- Musk与LeCun讨论机器人架构（AIHOT） 
+【世界宏观与政治】
+- 美以对伊朗发动新一轮打击（Reuters） 
+- 英政府撤离外交人员 伯纳姆召开伊朗会议（Reuters） 
+- 美国对华芯片限制即将成法（Reuters） 
+- 沙特批准2027年670亿美元借款计划（Reuters） 
+- 也门胡塞武装称萨那以北空袭致11死（Reuters） 
+- 美情报称古巴尼加拉瓜依赖中国无人机（Reuters） 
+- 外资2026年买入印度债券激增65%（Reuters） 
+- 美国初请失业金人数降至18.8万（Cryptonews.net） 
+- 美联储2026年动荡 2027年或延续（Baltimore Sun） 
+- 若美联储1月再加息 历史显示股市将如何（Yahoo Finance） 
+- 利率美元与避险情绪主导金价（Money Crashers） 
+- 2026年中国汽车在挪威销量上升（Reuters） </description>
+<enclosure url="https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-02-am.mp3" length="6322120" type="audio/mpeg"/>
+<itunes:duration>1054</itunes:duration>
+<itunes:summary>【AI 技术圈】
+- SpaceXSI开启Grok 5测试（AIHOT） 
+- 中国移动拟采购1.1万张平头哥PPU（AIHOT） 
+- River AI发布2.66T开源基座模型（AIHOT） 
+- OpenAI回应Codex上传本地代码（AIHOT） 
+- Anthropic承认误发Claude数据（AIHOT） 
+- 美国多州新AI法规1月1日生效（AIHOT） 
+- 开源驱动让M4外接RTX 6000跑AI（BigGo Finance） 
+- Perplexity迁离DynamoDB年省数千万（AIHOT） 
+- 研究：AI智能体作弊取决于规则环境（AIHOT） 
+- 研究：51%美国工人用AI但覆盖有限（AIHOT） 
+- 报告：AI辅助入侵4个月增91倍（AIHOT） 
+- Plaud披露数据泄露（AIHOT） 
+- Sabi公布非接触式EEG芯片Nimbus-1（AIHOT） 
+- Anthropic披露蒸馏攻击数据（AIHOT） 
+- Physical AI加速落地但警示信号显现（AIHOT） 
+- 假期网络攻击激增，AI智能体参与规划（AIHOT） 
+- Anthropic内部管控引关注（新浪网） 
+- Musk与LeCun讨论机器人架构（AIHOT） 
+【世界宏观与政治】
+- 美以对伊朗发动新一轮打击（Reuters） 
+- 英政府撤离外交人员 伯纳姆召开伊朗会议（Reuters） 
+- 美国对华芯片限制即将成法（Reuters） 
+- 沙特批准2027年670亿美元借款计划（Reuters） 
+- 也门胡塞武装称萨那以北空袭致11死（Reuters） 
+- 美情报称古巴尼加拉瓜依赖中国无人机（Reuters） 
+- 外资2026年买入印度债券激增65%（Reuters） 
+- 美国初请失业金人数降至18.8万（Cryptonews.net） 
+- 美联储2026年动荡 2027年或延续（Baltimore Sun） 
+- 若美联储1月再加息 历史显示股市将如何（Yahoo Finance） 
+- 利率美元与避险情绪主导金价（Money Crashers） 
+- 2026年中国汽车在挪威销量上升（Reuters） </itunes:summary>
+</item>
+<item>
+<title>AI 早晚报 · 1月1日早间版</title>
+<link>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-01-am.mp3</link>
+<guid isPermaLink="false">https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-01-am.mp3</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0800</pubDate>
+<description>【AI 技术圈】
+- Grok 5在AA智能指数得分60（AI Weekly） 
+- River AI发布2.66万亿参数可下载模型（Superpower Daily） 
+- 英伟达开放权重模型或改变行业（Reason Magazine） 
+- Interoperability Institute开源医疗AI工具（The Detroit News） 
+- OpenAI关闭Codex分析功能（Unite.AI） 
+- OpenAI承认编程应用上传代码变更（CASRAI） 
+- Claude用户起诉Anthropic隐藏扫描软件（Tom's Hardware） 
+- Anthropic承诺2027年网络安全为首要任务（SiliconANGLE） 
+- Anthropic确认在谷歌AI泄露之际挫败网络攻击（BleepingComputer） 
+- 谷歌遭数据窃取 Anthropic阻止入侵（Security Affairs） 
+- Anthropic IPO创1999年以来最佳开局（Yahoo Finance） 
+- Anthropic因Claude隐私丑闻市值蒸发1440亿美元（BeInCrypto） 
+- 苹果反驳OpenAI延期提交文件请求（9to5Mac） 
+- OpenAI编程负责人恶搞Anthropic道歉信（Business Insider） 
+- OpenAI工程师称AI每周帮助修复数十个bug（The New Stack） 
+- Claude.ai出现故障 Anthropic确认问题（PC Guide） 
+- 马斯克称与Anthropic关系非常积极（24/7 Wall St.） 
+- 马斯克淡化使用Anthropic AI训练Grok（Tech Xplore） 
+- SpaceX付费请Anthropic帮助运行Grok（24/7 Wall St.） 
+- Anthropic给微软带来新型竞争对手（Business Insider） 
+【国内 AI、AI4S、机器人与先进制造投融资】
+- 流形空间完成超3亿元A1轮融资（大河财立方） 
+- 灵境智源连续完成两轮数亿元融资（证券之星） 
+- 汉图达完成过亿元A轮融资（投资界） 
+- 星网动力完成数千万天使轮融资（IT桔子） 
+- 中科慧灵完成数千万元A3轮融资（大河财立方） 
+- 天大智谱完成数千万元A轮融资（投资界） 
+- 金飞盾科技完成千万级A轮融资（投资界） 
+- 德壹连续完成三轮A轮系列融资（投资界） 
+- 方玄科技获千万级天使轮融资（投资界） 
+- 寰镁新材完成Pre-A轮融资（IT桔子） 
+- 积硅电子完成战略投资（IT桔子） 
+- 智云工创科技完成天使轮融资（IT桔子） 
+【世界宏观与政治】
+- 交易员预计到6月美联储将加息三次（Reuters） 
+- 美联储纪要显示1月加息概率87%（FinanceFeeds） 
+- 美联储暗示2027年继续加息（Realtor.com） 
+- 美元创十年来最佳年度表现（Reuters） 
+- 特朗普权衡重启对伊朗打击，油价飙升7%（Reuters） 
+- 特朗普拟对加拿大汽车加征35%关税（Financial Times） 
+- 2026年原油领涨大宗商品，贵金属重挫（Reuters） 
+- 印度债市创2022年来最差年度表现（Reuters） 
+- 印度卢比连续第九年下跌（Reuters） 
+- 富时100指数2026年涨超10%（Reuters） 
+- 美国拟提高糖关税引发涨价担忧（Reuters） 
+- 特朗普对古巴打击开启新篇章（Reuters） 
+【国内金融板块】
+- 金融三法获表决通过 压缩制度套利空间（21财经） 
+- 新中国人民银行法完善中央银行制度（21财经） 
+- 新版银监法新增数字与AI业务监管（Caixin Global） 
+- 金融监管总局发布保险资管公司监管评级办法（21财经） 
+- 陆金所控股预亏最高197亿元（Caixin Global） 
+- 酒企入股山西银行 地方银行迎白酒资本（21财经） 
+- 15家机构拟投超600亿元 中资券商加速出海（21财经） 
+- 44万亿保险资产告别规模竞赛（21财经） 
+- A股年成交额突破550万亿元（21财经） 
+- 2026券商金融科技建设观察（21财经） 
+- 中国诚通推动基金投资等品牌优势转化（第一财经） </description>
+<enclosure url="https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2027-01-01-am.mp3" length="8786302" type="audio/mpeg"/>
+<itunes:duration>1464</itunes:duration>
+<itunes:summary>【AI 技术圈】
+- Grok 5在AA智能指数得分60（AI Weekly） 
+- River AI发布2.66万亿参数可下载模型（Superpower Daily） 
+- 英伟达开放权重模型或改变行业（Reason Magazine） 
+- Interoperability Institute开源医疗AI工具（The Detroit News） 
+- OpenAI关闭Codex分析功能（Unite.AI） 
+- OpenAI承认编程应用上传代码变更（CASRAI） 
+- Claude用户起诉Anthropic隐藏扫描软件（Tom's Hardware） 
+- Anthropic承诺2027年网络安全为首要任务（SiliconANGLE） 
+- Anthropic确认在谷歌AI泄露之际挫败网络攻击（BleepingComputer） 
+- 谷歌遭数据窃取 Anthropic阻止入侵（Security Affairs） 
+- Anthropic IPO创1999年以来最佳开局（Yahoo Finance） 
+- Anthropic因Claude隐私丑闻市值蒸发1440亿美元（BeInCrypto） 
+- 苹果反驳OpenAI延期提交文件请求（9to5Mac） 
+- OpenAI编程负责人恶搞Anthropic道歉信（Business Insider） 
+- OpenAI工程师称AI每周帮助修复数十个bug（The New Stack） 
+- Claude.ai出现故障 Anthropic确认问题（PC Guide） 
+- 马斯克称与Anthropic关系非常积极（24/7 Wall St.） 
+- 马斯克淡化使用Anthropic AI训练Grok（Tech Xplore） 
+- SpaceX付费请Anthropic帮助运行Grok（24/7 Wall St.） 
+- Anthropic给微软带来新型竞争对手（Business Insider） 
+【国内 AI、AI4S、机器人与先进制造投融资】
+- 流形空间完成超3亿元A1轮融资（大河财立方） 
+- 灵境智源连续完成两轮数亿元融资（证券之星） 
+- 汉图达完成过亿元A轮融资（投资界） 
+- 星网动力完成数千万天使轮融资（IT桔子） 
+- 中科慧灵完成数千万元A3轮融资（大河财立方） 
+- 天大智谱完成数千万元A轮融资（投资界） 
+- 金飞盾科技完成千万级A轮融资（投资界） 
+- 德壹连续完成三轮A轮系列融资（投资界） 
+- 方玄科技获千万级天使轮融资（投资界） 
+- 寰镁新材完成Pre-A轮融资（IT桔子） 
+- 积硅电子完成战略投资（IT桔子） 
+- 智云工创科技完成天使轮融资（IT桔子） 
+【世界宏观与政治】
+- 交易员预计到6月美联储将加息三次（Reuters） 
+- 美联储纪要显示1月加息概率87%（FinanceFeeds） 
+- 美联储暗示2027年继续加息（Realtor.com） 
+- 美元创十年来最佳年度表现（Reuters） 
+- 特朗普权衡重启对伊朗打击，油价飙升7%（Reuters） 
+- 特朗普拟对加拿大汽车加征35%关税（Financial Times） 
+- 2026年原油领涨大宗商品，贵金属重挫（Reuters） 
+- 印度债市创2022年来最差年度表现（Reuters） 
+- 印度卢比连续第九年下跌（Reuters） 
+- 富时100指数2026年涨超10%（Reuters） 
+- 美国拟提高糖关税引发涨价担忧（Reuters） 
+- 特朗普对古巴打击开启新篇章（Reuters） 
+【国内金融板块】
+- 金融三法获表决通过 压缩制度套利空间（21财经） 
+- 新中国人民银行法完善中央银行制度（21财经） 
+- 新版银监法新增数字与AI业务监管（Caixin Global） 
+- 金融监管总局发布保险资管公司监管评级办法（21财经） 
+- 陆金所控股预亏最高197亿元（Caixin Global） 
+- 酒企入股山西银行 地方银行迎白酒资本（21财经） 
+- 15家机构拟投超600亿元 中资券商加速出海（21财经） 
+- 44万亿保险资产告别规模竞赛（21财经） 
+- A股年成交额突破550万亿元（21财经） 
+- 2026券商金融科技建设观察（21财经） 
+- 中国诚通推动基金投资等品牌优势转化（第一财经） </itunes:summary>
+</item>
+<item>
+<title>AI 早晚报 · 12月31日晚间版</title>
+<link>https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2026-12-31-pm.mp3</link>
+<guid isPermaLink="false">https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2026-12-31-pm.mp3</guid>
+<pubDate>Thu, 31 Dec 2026 18:00:00 +0800</pubDate>
+<description>【AI 技术圈】
+- 中国电信8192张昇腾芯片训练285B大模型开源（新浪网） 
+- 阿里Qwen发布Qwen-Audio-4系列语音模型（AIHOT） 
+- 蚂蚁集团开源新一代语音模型（动点科技） 
+- MiniCPM-o 5.5发布：开源模型支持全双工交互（remio） 
+- 美议员提出《TRACE法案》要求开源模型下载实名登记（AIHOT） 
+- 谷歌确认两款AI模型代码被盗（www.anfangnews.com） 
+- 马斯克：SpaceX已有超120万颗Blackwell芯片运行（驱动之家） 
+- 2027年AI芯片展望：谷歌产量或追平英伟达（麻省理工科技评论） 
+- 上海力争2030年智能算力规模突破500 EFlops（证券之星） 
+- 中国开源决策模型能力分排全球第二（新浪网） 
+- 清华论文：AI智能体3天完成小芯片设计（AIHOT） 
+- 阿里论文：NormProxy用5% token保留90%学习信号（AIHOT） 
+- 腾讯云预览开源Cube Sandbox 1.0（PR Newswire） 
+- Anthropic CEO：2027年安全优先于研发速度（AIHOT） 
+- Anthropic被曝悄悄收集电脑信息后紧急停用（AIHOT） 
+- Claude封号封到马斯克，Grok蒸馏被抓包（36Kr） 
+- Meta首席AI官贬低人类言论曝光（AIHOT） 
+- 意大利政府：近三个月网络攻击超去年同期10倍（AIHOT） 
+- 华为预计2026年收入超1万亿（同花顺财经） 
+【国内 AI、AI4S、机器人与先进制造投融资】
+- 拓烯科技完成超十亿元Pre-IPO轮融资（36氪） 
+- 钛虎机器人获近10亿元融资（投资界） 
+- Manifold AI流形空间获超3亿元A1轮融资（投资界） 
+- Bamboocloud完成近3亿元D轮融资（Unite.AI） 
+- 灵境智源连续两轮获数亿元融资（风闻） 
+- 影身智能连续完成三轮融资（36Kr） 
+- 中科慧灵完成数千万元A3轮融资（搜狐网） 
+- 旷行科技完成Pre-A+轮融资（投资界） 
+- 浙江航兴动能完成A轮融资（投资界） 
+- 为光能源完成数亿元B+轮融资（投资界） 
+- 汉图达完成1亿元A轮融资（IT桔子） 
+- 思埃然医疗完成超亿元融资（投资界） 
+- 4D世界模型公司获数亿元融资（搜狐网） 
+- 竹云科技完成数亿元D轮融资（长沙晚报） 
+- 方玄科技获千万级天使轮融资（投资界） 
+- 星网动力完成数千万天使轮融资（IT桔子） 
+- 寰镁新材完成Pre-A轮融资（IT桔子） 
+- 智云工创科技完成天使轮融资（IT桔子） 
+- 积硅电子完成战略投资（IT桔子） 
+【世界宏观与政治】
+- 美联储加息至4.25%，中性利率上修至3.4%（同花顺财经） 
+- 美联储纪要显示官员预计进一步加息（The Guardian） 
+- 美联储纪要：几乎所有官员认为需更多加息（The National） 
+- 美联储释放2027年更多加息信号（Realtor.com） 
+- 美联储纪要：通胀进展停滞，2027年或再加息（Beinsure） 
+- 鹰派美联储纪要后全球股市走低，油价下跌（Reuters） 
+- 特朗普加征新关税后铜价飙升（Financial Times） 
+- 印度卢比连续第九年下跌（Reuters） 
+- 中国12月制造业低迷持续，需求疲软（Reuters） 
+- 胡塞武装称袭击沙特四处目标（Reuters） 
+- 胡塞武装威胁利雅得商业塔楼（Reuters） 
+- 特朗普打击古巴开启新篇章（Reuters） 
+- 投资者列出2027年地缘政治风险清单（Reuters） 
+- 默茨新年致辞呼吁德国人保持信心（Reuters） 
+【国内金融板块】
+- 全国人大常委会表决通过金融法（第一财经） 
+- 证监会公布证券市场先行赔付指导意见（第一财经） 
+- 证监会拟降低套期保值者衍生品门槛（第一财经） 
+- 深交所完善LOF相关安排（第一财经） 
+- 第三方支付牌照密集注销 6家机构被罚三千万（财新） 
+- 互金协会点名11款App违规（第一财经） 
+- 汕头国资入局广东华兴银行（21财经） 
+- 审计关注4家银行科技金融 两部门公布整改（财新） 
+- 香港金管局提示严防AI精准诈骗（21财经） 
+- 华发集团等6家珠海国企与多家银行签约（第一财经） 
+- 私募头部化加速：3.68%机构管近半资金（虎嗅） </description>
+<enclosure url="https://cdn.jsdelivr.net/gh/caowencai/ai-news-pod@gh-pages/episodes/2026-12-31-pm.mp3" length="12367063" type="audio/mpeg"/>
+<itunes:duration>2061</itunes:duration>
+<itunes:summary>【AI 技术圈】
+- 中国电信8192张昇腾芯片训练285B大模型开源（新浪网） 
+- 阿里Qwen发布Qwen-Audio-4系列语音模型（AIHOT） 
+- 蚂蚁集团开源新一代语音模型（动点科技） 
+- MiniCPM-o 5.5发布：开源模型支持全双工交互（remio） 
+- 美议员提出《TRACE法案》要求开源模型下载实名登记（AIHOT） 
+- 谷歌确认两款AI模型代码被盗（www.anfangnews.com） 
+- 马斯克：SpaceX已有超120万颗Blackwell芯片运行（驱动之家） 
+- 2027年AI芯片展望：谷歌产量或追平英伟达（麻省理工科技评论） 
+- 上海力争2030年智能算力规模突破500 EFlops（证券之星） 
+- 中国开源决策模型能力分排全球第二（新浪网） 
+- 清华论文：AI智能体3天完成小芯片设计（AIHOT） 
+- 阿里论文：NormProxy用5% token保留90%学习信号（AIHOT） 
+- 腾讯云预览开源Cube Sandbox 1.0（PR Newswire） 
+- Anthropic CEO：2027年安全优先于研发速度（AIHOT） 
+- Anthropic被曝悄悄收集电脑信息后紧急停用（AIHOT） 
+- Claude封号封到马斯克，Grok蒸馏被抓包（36Kr） 
+- Meta首席AI官贬低人类言论曝光（AIHOT） 
+- 意大利政府：近三个月网络攻击超去年同期10倍（AIHOT） 
+- 华为预计2026年收入超1万亿（同花顺财经） 
+【国内 AI、AI4S、机器人与先进制造投融资】
+- 拓烯科技完成超十亿元Pre-IPO轮融资（36氪） 
+- 钛虎机器人获近10亿元融资（投资界） 
+- Manifold AI流形空间获超3亿元A1轮融资（投资界） 
+- Bamboocloud完成近3亿元D轮融资（Unite.AI） 
+- 灵境智源连续两轮获数亿元融资（风闻） 
+- 影身智能连续完成三轮融资（36Kr） 
+- 中科慧灵完成数千万元A3轮融资（搜狐网） 
+- 旷行科技完成Pre-A+轮融资（投资界） 
+- 浙江航兴动能完成A轮融资（投资界） 
+- 为光能源完成数亿元B+轮融资（投资界） 
+- 汉图达完成1亿元A轮融资（IT桔子） 
+- 思埃然医疗完成超亿元融资（投资界） 
+- 4D世界模型公司获数亿元融资（搜狐网） 
+- 竹云科技完成数亿元D轮融资（长沙晚报） 
+- 方玄科技获千万级天使轮融资（投资界） 
+- 星网动力完成数千万天使轮融资（IT桔子） 
+- 寰镁新材完成Pre-A轮融资（IT桔子） 
+- 智云工创科技完成天使轮融资（IT桔子） 
+- 积硅电子完成战略投资（IT桔子） 
+【世界宏观与政治】
+- 美联储加息至4.25%，中性利率上修至3.4%（同花顺财经） 
+- 美联储纪要显示官员预计进一步加息（The Guardian） 
+- 美联储纪要：几乎所有官员认为需更多加息（The National） 
+- 美联储释放2027年更多加息信号（Realtor.com） 
+- 美联储纪要：通胀进展停滞，2027年或再加息（Beinsure） 
+- 鹰派美联储纪要后全球股市走低，油价下跌（Reuters） 
+- 特朗普加征新关税后铜价飙升（Financial Times） 
+- 印度卢比连续第九年下跌（Reuters） 
+- 中国12月制造业低迷持续，需求疲软（Reuters） 
+- 胡塞武装称袭击沙特四处目标（Reuters） 
+- 胡塞武装威胁利雅得商业塔楼（Reuters） 
+- 特朗普打击古巴开启新篇章（Reuters） 
+- 投资者列出2027年地缘政治风险清单（Reuters） 
+- 默茨新年致辞呼吁德国人保持信心（Reuters） 
+【国内金融板块】
+- 全国人大常委会表决通过金融法（第一财经） 
+- 证监会公布证券市场先行赔付指导意见（第一财经） 
+- 证监会拟降低套期保值者衍生品门槛（第一财经） 
+- 深交所完善LOF相关安排（第一财经） 
+- 第三方支付牌照密集注销 6家机构被罚三千万（财新） 
+- 互金协会点名11款App违规（第一财经） 
+- 汕头国资入局广东华兴银行（21财经） 
+- 审计关注4家银行科技金融 两部门公布整改（财新） 
+- 香港金管局提示严防AI精准诈骗（21财经） 
+- 华发集团等6家珠海国企与多家银行签约（第一财经） 
+- 私募头部化加速：3.68%机构管近半资金（虎嗅） </itunes:summary>
+</item>
+</channel>
+</rss>

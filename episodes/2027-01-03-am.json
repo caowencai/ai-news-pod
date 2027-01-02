@@ -1,0 +1,250 @@
+{
+  "id": "2027-01-03-am",
+  "title": "AI 早晚报 · 1月3日早间版",
+  "date": "2027-01-03",
+  "slot": "am",
+  "description": "【AI 技术圈】\n- SpaceXSI发布Grok 5 Beta（AIHOT） \n- 微软自研芯片性能追平GB300（AIHOT） \n- 美对华AI芯片出口管制法案生效（AIHOT） \n- 中国首部人工智能法草案征求意见（虎嗅网） \n- 前xAI班底初创训出2.66万亿参数开源模型（麻省理工科技评论） \n- PewDiePie发布开源模型Ajax（Tom's Hardware） \n- DeepMind公布智能体安全监督测试（AIHOT） \n- OpenAI让智能体自主研究数学与计算机科学（AIHOT） \n- OpenAI将于1月14日下线GPT-4o等API（The Defiant） \n- OpenAI语音模型1月6日停用（Voice Over Herald） \n- 研究：AI审稿人给编造结果论文打分更高（AIHOT） \n- 研究：AI建议课题或收窄科学探索（AIHOT） \n- 研究：聊天中谎报年龄性别难防推断（AIHOT） \n- inclusionAI发布Qwen3.5合并模型（AIHOT） \n- Hindsight AI开源智能体团队工具（Pulse 2.0） \n- Anthropic在美三州试点Claude年龄核验（AIHOT） \n- 欧盟拟修订版权法保障AI训练报酬（AIHOT） \n- 实时语音翻译API排名：Gemini 4居首（AIHOT） \n- AI数据中心企业以补偿平息社区反对（Tom's Hardware） \n【世界宏观与政治】\n- 美联储自2023年来首次加息（ABC News - Breaking News, Latest News and Videos） \n- 伊朗发动反击 特朗普誓言推进战争（Reuters） \n- 特朗普打击伊朗加深与西方盟友裂痕（Financial Times） \n- 袭击严重扰乱海湾航空出行（Financial Times） \n- 美以重启对伊打击引发各方反应（Reuters） \n- 11月就业减少6000 数据与加息考验股市（MoneyWise.com） \n- 朝鲜经济受俄中关系支撑但收益不均（Reuters） \n- 孟加拉国冲突致九人死亡（Reuters） \n- 经济学家对美联储今年是否加息分歧（ABC News - Breaking News, Latest News and Videos） \n- 特朗普称美联储为最危险敌人（AOL.com） \n- 比亚迪销量增速创六年最弱（Reuters） \n【国内金融板块】\n- 法院裁定恒大地产破产（Caixin Global） \n- 工行副行长张伟武辞任赴进出口银行（21财经） \n- 陆挺谈后地产与AI时代财政重构（Caixin Global） \n- 财新周刊关注国资基金退潮（财新周刊） \n- 财新周刊关注汇源借壳卡壳（财新周刊） \n- 下周财经日历1月4日至10日（第一财经） ",
+  "audio": "episodes/2027-01-03-am.mp3",
+  "duration_sec": 1095,
+  "size": 6568820,
+  "chapters": [
+    {
+      "title": "开场",
+      "start_sec": 0
+    },
+    {
+      "title": "AI 技术圈",
+      "start_sec": 24
+    },
+    {
+      "title": "世界宏观与政治",
+      "start_sec": 687
+    },
+    {
+      "title": "国内金融板块",
+      "start_sec": 917
+    },
+    {
+      "title": "收尾",
+      "start_sec": 1090
+    }
+  ],
+  "sources": [
+    {
+      "section": "ai_tech",
+      "headline": "SpaceXSI发布Grok 5 Beta",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/aaqwxabwhncjevus4qr4osz2v"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "微软自研芯片性能追平GB300",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/nl7f54zei8yt305npzrt8nw69"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "美对华AI芯片出口管制法案生效",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/ae6ac8jv7fk6ryc6t93apujq3"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "中国首部人工智能法草案征求意见",
+      "source_name": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NTlFTRWVJa1dMRFRYNi13TTV2NXFVMjVjVmhZcUlpMWdScWc2cHF0OWtyOGF3Y2E5NkZJSktZT180aVRPUTRnOHZqSU1lRy1QTGdsMw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "前xAI班底初创训出2.66万亿参数开源模型",
+      "source_name": "麻省理工科技评论",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lQkF2T3JiZk9TUzROWmpBNEEzTERQekh4cktoMURfWTlmRGh3c01ETmItdWM1RS1FV0IySmRGazI3M3cwYVVYc1VuWXhISy1RaUYteHZFVQ?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "PewDiePie发布开源模型Ajax",
+      "source_name": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOYVB3bVctZ0EzUENRb1lzNjVFSGhsN0cwSWd6UW1NREhJNnVGRC1Bal9LbkJxTDFuTFptQWh2VjE0STJhM3lRdkpZaDgtbXpRWkx2U1ZrOWMyVk5yT3BOM2poNWgtRHFJS3E3ZVhIUE9zNXE4RHFKemUzYlZ2RWtfRmRNOGF1UU5TU0c4Q2dSemFhUlNLTjhOUEJwWlNybVdHbUlJSGdjLThaakhNUFpzTzF2S01qSXdETDAzdVh4R1BrRl8xSDdFeXlTbVl5VzdyakJ0TnhSYmY4cGdnMkQwQW9QZWJTclhhbngycnZFRW5pY3d4RXMzbC1FSEd5R3BCSXExN2hhd19zb3RHQmx2MU9YbDYxV2ZTU09FS3dPVjVKQmJ2djNTVVoxSmlnRlNNQ3U2Z3JR?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "DeepMind公布智能体安全监督测试",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/wtffye04h2prlo9rmfms7mhc0"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI让智能体自主研究数学与计算机科学",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/l5hq6j7udx3cqh3g2088q7134"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI将于1月14日下线GPT-4o等API",
+      "source_name": "The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3MxSThfbmtnY0lvNVZmN0ZmcEhtWlZyWEF3NmRlRnhRQndaRG55NmdKa2dKX1ZQQXJEYlBjVWttUFVaNzM5X3I5WDViUDJZN1AtR2NEcW0wZFFmeU11eXBzcjlTclNic3JrMTRhREdvLUt3MHozaVl2b1g4MHphWkh4RjhkWjFvd2tza3Y2TDZKQQ?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI语音模型1月6日停用",
+      "source_name": "Voice Over Herald",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkYtZUVDYTdYeHlnaUhiLUxYbmVEX3BZdFVoNmdEZHVuRmM2VGxfNUFmTWJnVlhZRUhrcjNQNTc4OTh2b0R2TGtwQ3BHVUJXd0ZwR3VBZndkWkZ3bnJ1bXhDRXJ2Vlota3F3MUlPNzU4Nmg5UnJLV0lXcEhaeWFKbUtkekJ1NmpxN0xEYzB1RkFDS0E?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "研究：AI审稿人给编造结果论文打分更高",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/fpzkm5xyyhhe7d1be3sb3y2ch"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "研究：AI建议课题或收窄科学探索",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/v30rtldoifw4d3gya5pvl1qol"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "研究：聊天中谎报年龄性别难防推断",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/h0frm7ifz9xoqw7k2kl17ydxb"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "inclusionAI发布Qwen3.5合并模型",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/jb6mdsjl3459qguawhueqs2t8"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Hindsight AI开源智能体团队工具",
+      "source_name": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU96bzczaVA5aGdJZUs3c2czMTBOY0lkZnAzbzJqNWdieWRfclNENklzMjBwUy1MLTYxa08tUEdtMVFNcUF5TmFOSkxqdVZwMXFQVENnSHhVSWQtMlVDVXVWcGxiU2NoUFNOd1Y3X2NLUm8yMEJvMWpSQjBLNEUtTmRCaElTYlB1M2xybl9RdGpzeXRybEtqMVpheHY?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic在美三州试点Claude年龄核验",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/xn9jcncd3snfe23logovejh8g"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "欧盟拟修订版权法保障AI训练报酬",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/tkcrigoe5potltsj55k00g59x"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "实时语音翻译API排名：Gemini 4居首",
+      "source_name": "AIHOT",
+      "url": "https://aihot.news/items/lupqzox2zxklru0geha0m0z8n"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "AI数据中心企业以补偿平息社区反对",
+      "source_name": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcTd5eHcwa3NyNkRJU3RDUWxaZGpLcmhvU3pkUVJuU3RScWNHcXRrRGZNWDdZU2NIVFJ0Z3o2SkVHeDVSeDRSeklITlB6ME8xdllFYWdUTkFibnNPX0Y3VzFzelZFWHFQNHBaalEwOE5JZk1ra1pKYU9MSDNiWHQ2YXJnVVotNDNyZ0lKdXRSeWoyaG1EVlZqVTFBSUlYeVZidDlkM0VKQ0NTbllZQlpSNFRaS3B1MWdWLUJEQjhURWNMdU9fbXhmV2VReDBsZHQ4cXhQSmg2RmhZNUZlc1NkMzB1WlJpejZtRjFiSjgwdkZXbWREYzBJcjZMblFycEVmaDFpNXd5QWpiTTNrS0tRbncyOW5YTE1WUWVtOW1STUhWVm5tSVBPbjJTczZHemV6dlFKUGdCSHFfVnMyRWtPR1phQmE5XzlKUDBicTdtWE5mZUYyS2tzZEZB?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储自2023年来首次加息",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "伊朗发动反击 特朗普誓言推进战争",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普打击伊朗加深与西方盟友裂痕",
+      "source_name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTEo2WVdLSnV3bnBXUkhLQkpNcFR4T1U2ZDg3ano3dnN5UWVDd082alR2NTJoMm5odHpNZnlRY21uZXlHU0x1cWdKM2thY20tNjQ3Z1BWWVM3T2ZlaTRFRl9HQzM3T01JV19MY3VnRENlTEotNkljVDE5NDdSQW5WVUpJVUQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "袭击严重扰乱海湾航空出行",
+      "source_name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUxOekUwZ2toRFQ0Rkt5UE1LN2phd1A1T0VreVZvZW1CenFwSXJzNzczNFo1Q09CUnk3N2JPQ1BQZUJMSGl0bTFfS0MyRTJRWmlnbGQzODdLWGtUUzV5NFY0MFpQYjc1cDJUZm1jbEE1ejBRaHIwUFJiQWRRZm0telhITkI?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美以重启对伊打击引发各方反应",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "11月就业减少6000 数据与加息考验股市",
+      "source_name": "MoneyWise.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WNG1BMGZOSG5mMWJqcGw4RlY2dURQcHBCNW52ckJrcmxpWjA1eFJFNWg4dV81Q1pURVFnVW9SN212WUtyUWN2N3pRRXMwNzlKNVJlX1R3SEZwbHVIRUZWREJMSUpLQUlMR19kR2tENy1WSy1OQ0dtSWJUaw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "朝鲜经济受俄中关系支撑但收益不均",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "孟加拉国冲突致九人死亡",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNamlfVTRDSEZRVlVPYUg3Ul91emZyY0lmMUZ6Z3Q4M08tQlBCMGhBZFdJd1hranVDc3p4UE9vRHBNZVRqZGx2MEhhYS1JZktDbEJGc0RELVFNeXh3cWt6bkxwVmt2VnBRaGJOd3JQcnNQbFY0YUoyRkNqMUtoY09Hbkc4aHZTQjZUV0xEMng2X05OS3BRc2FjTzdBMEM1WURSeTJ5anBuaXQxQ0oxUVhBWVRUTkd0M2dqWW40YTlqNA?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "经济学家对美联储今年是否加息分歧",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普称美联储为最危险敌人",
+      "source_name": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1R3OHFHUkZPOU1UVmtDTkpXZ1JrV2l4ZHFiMTdCR182SlZBWDdqY0ZPaEhBbHdSQ0Qxenkwd3Z6RmJHVFhmTkkzbWp3LW5qM0hNdjFjbG1SaU9ackdKczZYY29sZjFWM09nRWZyN0xocWo1YW8xbjktR25FWG9LZGdaMlk?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "比亚迪销量增速创六年最弱",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "法院裁定恒大地产破产",
+      "source_name": "Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFMGZIbkFXX0lSTVQ4UzJCRmZIUmpGdHM0bmdWcmE0cWVDTWNEM2dQRlhmSkN2LVctMFhyY0ZXblhmZ2I3Ri1TQUNVU19nMENLZW5xU1dCTUNlb2plUEVvSDhReHlVTDQ?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "工行副行长张伟武辞任赴进出口银行",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmVaMEM4WlFqVWNHX1U3Uk43RnpESnFBaDhpSlg4YnRpMHI4SDhPbnpURVBHOEd4SURJWGx0YXVvMDZYaml5bWJkR2oyeEJxMkJ6TTRXSURVdWhzX0loWjY0LUJFRm5OR1VyV053YUs3Y0ZkT2FnSlVhODFXbGFvUmM0WnZwc0MtTi1WVw?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "陆挺谈后地产与AI时代财政重构",
+      "source_name": "Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sY2RiTUR6eWM3d0hhQng3M2pUNHhjVWVnNmZkVnVZNFdYdFI2cWdjUUh2QkgwNHRlOFdveG9tYmJrMDJCSi1kMmtLcThfdHdjVnB0SWRLaHpsZGZ3QW5vVnF3?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "财新周刊关注国资基金退潮",
+      "source_name": "财新周刊",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVcF9QaFpiaGM1OHpzTDF2MHFEWnI3TjJNbVVMSXNhZUtmYzRMZ3dBMm1TaVhJYjE5akI3eEtXVmh3TFpCeWVoeUNHbkQwRjJvRWh0d002OVVlSUljbGgwbg?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "财新周刊关注汇源借壳卡壳",
+      "source_name": "财新周刊",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUHFOWEdsSll6dVFtQmw0Z2JjWUhVMEE0eVpqSHBEcDZMVm9iTktRN1RUQXpYTERnLWotbElNNjlxR2JjQ05pQWNjSXRkbS1jT3I4emRuNUEtNDFfRkVLbA?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "下周财经日历1月4日至10日",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GZ243M3V4RlNHd1ZuLUdkZHZiQzRmamw5VmhaRkdQdFRGZTVyaldVeElYcGxFaldSa3RPVUEtRVRTMF9hOEVyclk3ekg5czVZMUlj?oc=5"
+    }
+  ]
+}

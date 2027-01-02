@@ -1,0 +1,368 @@
+{
+  "id": "2027-01-01-am",
+  "title": "AI 早晚报 · 1月1日早间版",
+  "date": "2027-01-01",
+  "slot": "am",
+  "description": "【AI 技术圈】\n- Grok 5在AA智能指数得分60（AI Weekly） \n- River AI发布2.66万亿参数可下载模型（Superpower Daily） \n- 英伟达开放权重模型或改变行业（Reason Magazine） \n- Interoperability Institute开源医疗AI工具（The Detroit News） \n- OpenAI关闭Codex分析功能（Unite.AI） \n- OpenAI承认编程应用上传代码变更（CASRAI） \n- Claude用户起诉Anthropic隐藏扫描软件（Tom's Hardware） \n- Anthropic承诺2027年网络安全为首要任务（SiliconANGLE） \n- Anthropic确认在谷歌AI泄露之际挫败网络攻击（BleepingComputer） \n- 谷歌遭数据窃取 Anthropic阻止入侵（Security Affairs） \n- Anthropic IPO创1999年以来最佳开局（Yahoo Finance） \n- Anthropic因Claude隐私丑闻市值蒸发1440亿美元（BeInCrypto） \n- 苹果反驳OpenAI延期提交文件请求（9to5Mac） \n- OpenAI编程负责人恶搞Anthropic道歉信（Business Insider） \n- OpenAI工程师称AI每周帮助修复数十个bug（The New Stack） \n- Claude.ai出现故障 Anthropic确认问题（PC Guide） \n- 马斯克称与Anthropic关系非常积极（24/7 Wall St.） \n- 马斯克淡化使用Anthropic AI训练Grok（Tech Xplore） \n- SpaceX付费请Anthropic帮助运行Grok（24/7 Wall St.） \n- Anthropic给微软带来新型竞争对手（Business Insider） \n【国内 AI、AI4S、机器人与先进制造投融资】\n- 流形空间完成超3亿元A1轮融资（大河财立方） \n- 灵境智源连续完成两轮数亿元融资（证券之星） \n- 汉图达完成过亿元A轮融资（投资界） \n- 星网动力完成数千万天使轮融资（IT桔子） \n- 中科慧灵完成数千万元A3轮融资（大河财立方） \n- 天大智谱完成数千万元A轮融资（投资界） \n- 金飞盾科技完成千万级A轮融资（投资界） \n- 德壹连续完成三轮A轮系列融资（投资界） \n- 方玄科技获千万级天使轮融资（投资界） \n- 寰镁新材完成Pre-A轮融资（IT桔子） \n- 积硅电子完成战略投资（IT桔子） \n- 智云工创科技完成天使轮融资（IT桔子） \n【世界宏观与政治】\n- 交易员预计到6月美联储将加息三次（Reuters） \n- 美联储纪要显示1月加息概率87%（FinanceFeeds） \n- 美联储暗示2027年继续加息（Realtor.com） \n- 美元创十年来最佳年度表现（Reuters） \n- 特朗普权衡重启对伊朗打击，油价飙升7%（Reuters） \n- 特朗普拟对加拿大汽车加征35%关税（Financial Times） \n- 2026年原油领涨大宗商品，贵金属重挫（Reuters） \n- 印度债市创2022年来最差年度表现（Reuters） \n- 印度卢比连续第九年下跌（Reuters） \n- 富时100指数2026年涨超10%（Reuters） \n- 美国拟提高糖关税引发涨价担忧（Reuters） \n- 特朗普对古巴打击开启新篇章（Reuters） \n【国内金融板块】\n- 金融三法获表决通过 压缩制度套利空间（21财经） \n- 新中国人民银行法完善中央银行制度（21财经） \n- 新版银监法新增数字与AI业务监管（Caixin Global） \n- 金融监管总局发布保险资管公司监管评级办法（21财经） \n- 陆金所控股预亏最高197亿元（Caixin Global） \n- 酒企入股山西银行 地方银行迎白酒资本（21财经） \n- 15家机构拟投超600亿元 中资券商加速出海（21财经） \n- 44万亿保险资产告别规模竞赛（21财经） \n- A股年成交额突破550万亿元（21财经） \n- 2026券商金融科技建设观察（21财经） \n- 中国诚通推动基金投资等品牌优势转化（第一财经） ",
+  "audio": "episodes/2027-01-01-am.mp3",
+  "duration_sec": 1464,
+  "size": 8786302,
+  "chapters": [
+    {
+      "title": "开场",
+      "start_sec": 0
+    },
+    {
+      "title": "AI 技术圈",
+      "start_sec": 22
+    },
+    {
+      "title": "国内 AI、AI4S、机器人与先进制造投融资",
+      "start_sec": 623
+    },
+    {
+      "title": "世界宏观与政治",
+      "start_sec": 901
+    },
+    {
+      "title": "国内金融板块",
+      "start_sec": 1217
+    },
+    {
+      "title": "收尾",
+      "start_sec": 1460
+    }
+  ],
+  "sources": [
+    {
+      "section": "ai_tech",
+      "headline": "Grok 5在AA智能指数得分60",
+      "source_name": "AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVI0Z3hEeHVLdmM4V1BYLUZLREVCd3JlempqNC1maUhoN2ZCVWkyZmpuRlpZVWpvRW1nUGZQbFB5MUZSc0NueHE0NjYxeTBfVmxzZjFwNTRXMjBpajk3ZzNScmlTZlZ1T0Z2QW5PbWdqNnFseTF1MmY0dU1QQkYxcjRWWDBZZlJwWWVCSHdLR3I0MWZ2?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "River AI发布2.66万亿参数可下载模型",
+      "source_name": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDZpX0NoaG1tbDRtM1lZempqUElWRWdjckFlbVdBS0JUUkhUUFdNZnpWQ0dfcjlCVmZaZWJWQjA4VTRubDNNN3lfS0RaS2JOTGpVN1pvQ1ZlVGtiQ0dHUzc0Zktub2lYRzZJTFhvVlJRUWk4RGx1YzExdE05a1dHZFZQaDRTR2RUdTN5bzhXVW9tMlpiOTBiWWdaZkpJMFRNZTVUdE55azc?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "英伟达开放权重模型或改变行业",
+      "source_name": "Reason Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWtMelRVTTVGZmVSeXdLMFNEckxLV3JmcVh5TzV6NVM3aVRvWHd3UmVSV0NuMUhUY2MtWTlkdkd4S2xaZldFTWp2a1lqS3Rld1dwSG8zWXNkN2VJNE5iTlk2SU9idFkwdEQyci1sbWFPelgwNmRlZEt3VnViMUxaeWE1MjVqQ3M0VnBOaTZEZGI1UkRJUmdpMk5jNGpvV3Bzc3dMVXVaZw?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Interoperability Institute开源医疗AI工具",
+      "source_name": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU3F3dzh1RUJ6bXNQNm8wOFBpZE05V29Oa3ZMWG1obE5QREdNTlMwSkdyeDRNeVlSc2NCcE81OWFnS0xLVVVZbzM5bmdqUVk3Z2w2eDlpQ2M0R1d0aU5uZC1BQWVSbXlBbXBaTmFjZG9NelZ2LTJyelFwdGcyMFZhVWV5S0RfYWRkejNoaGx4dER6dGVCdnl2UEFiX3F4dkE3ZmhmQUVYMXNISUlYc3paRjZVa0JHM1VVaU44MGtJMWdQSkxGVmlYYU04bjZXNlZibUdRYl9zckpTdm4wazJJY2gyNG9OaXliY3BzVkloS3o?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI关闭Codex分析功能",
+      "source_name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDg4WUFMcTNhVndIaWpSWkRaMEhHNm1RVFNDSlpXSUM0LXhoa1FGZGRiVW03SktaVzNBWExnUmhnTHNUR0pJYVhkRG5acXZ3d0p5czNsSXNoWi1QSE1pM1YwVnAzM0FQWm1ZdVFob2IzZ3lpTm5seWxGNjdfMWJUNThGX3FhZVdZSE4xRA?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI承认编程应用上传代码变更",
+      "source_name": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUhnV1pLSVhsVDl4cDNyV3pKQmdEcmxKcVFPaDhWRmFER3o1OW1sRHh4RVN3dDhjMDh3a0V6OFRNbHdkN3N2NmlpQXBac0pfQnZqUmtPMzQzaThsRTFZWGloNFFKcDBieGhJR19xUTlocktLdjA3Q3pXZFFURXExUXRraVBzQXk0RXlEMnFkdnh0M1B1TmZadk93?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Claude用户起诉Anthropic隐藏扫描软件",
+      "source_name": "Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic承诺2027年网络安全为首要任务",
+      "source_name": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic确认在谷歌AI泄露之际挫败网络攻击",
+      "source_name": "BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "谷歌遭数据窃取 Anthropic阻止入侵",
+      "source_name": "Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic IPO创1999年以来最佳开局",
+      "source_name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic因Claude隐私丑闻市值蒸发1440亿美元",
+      "source_name": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "苹果反驳OpenAI延期提交文件请求",
+      "source_name": "9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2JRX2FyZDdrOUJ4YkNWYjRLMU9yT1hkQ3JheGFnbk4xOEdWa1VSMzc4NXQ1REhEaWI3Mm1pdGphVXFqSFVUTEJPMGJxZjN6WGNpY1F4UkxHbWhjMHNRcTRuTHZDdlBQSEYtWmJxR3U0Y1lnZDBieVFSdmlfeTIwYWtYd1FqZ25MekwwbTBEYlRoMzVrTGhlaTh1UFBGd00?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI编程负责人恶搞Anthropic道歉信",
+      "source_name": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "OpenAI工程师称AI每周帮助修复数十个bug",
+      "source_name": "The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRTHdzcGpRSUV1WUdPRlFrR095cGNMRGFMakNKMFczdEREeTBxQUxEaU5lV25RNEFxTUdhbDhBeGQ1bDNQekkzSWdmQWNIZjFZYWY2bVhSTnJtMHhIaUZMU0hNRTQ5UmhP?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Claude.ai出现故障 Anthropic确认问题",
+      "source_name": "PC Guide",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "马斯克称与Anthropic关系非常积极",
+      "source_name": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekFIM2dSdXhHUm5rZVUzeUNwQk5OWnZGd2d1YTdnTnRsc1AzZi1JN2NDajFGeXVMcTljeGdYQzV4US1qODJSQjNHMGJOTE9uRU1lT2xUbi1hOHNyXzBHSkk2dGhyQ2VfNkdRYnk2V0g3cWx3RzFTV1ctdXlCV0ZaZzJKblFidGVJZmR5MVMtM3hkN01NRDNMWW9tN3Y2OVJUVXAwOEhXWmFYbGpwS25qbVUya25ZZ2V6bUV4dzAzWm42clZONzhJRVdUbUdXQ21uSkxFcEREN0tHUXREVE5GVmFmLVpLNnI0SjVMZkcyNkgzRnZGVGJQN244TU1RWGVjSTFtag?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "马斯克淡化使用Anthropic AI训练Grok",
+      "source_name": "Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ETVptME5hNV91SjNWT1ViclMzdnBSc0pOX3gyam80aDZqMF9kMFVnYXVuNW0xR0VmdDZBRmpnc01ZdnFCenRZN0EzdGtXZjZsRU5UVF8zckM1ZzBYTEFRX1RKVmhQM2VRaGo3T1RDWXo3ODJ0bDZTNm5wMzhhUQ?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "SpaceX付费请Anthropic帮助运行Grok",
+      "source_name": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEo3b1FxQlk5NmVTcUFPZVRNd2J5anVZNUtlWk9QYk5uTjhnMnRsTGdEU2hsMzRfdDAyRzlmaU1SNVVWMm85Y1dRSEl4Wk5FdGJiVDZQdlNYeHVpbnkxZ0Y3X2FDWGhMTTRlUDVxT2FRVXRHRC1fZGNGc1hvX0pHNXdtUHh0akp0U1V4UFJEV3hiWnhyaTZPSDRIbUNPcVlWdnphT2w3Sm9oYW8?oc=5"
+    },
+    {
+      "section": "ai_tech",
+      "headline": "Anthropic给微软带来新型竞争对手",
+      "source_name": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "流形空间完成超3亿元A1轮融资",
+      "source_name": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UYkEzRk4yY2E3TWFPX25oNmt3cTZScDF6UHdmQkkwd0sxZDhqcGtfTG0yN0dLMFZvMUlhaUNwbEVpa1pwNHFHZG1ORWRHLTFzSWsw?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "灵境智源连续完成两轮数亿元融资",
+      "source_name": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91YVRna25fR1ZwQUxuTWdPZVN2a1E3RzQ0cnZIb25FU1pwdU5aSUZSdWoydzhRSjBCTVFzZHozNWZLNHFyQkIzNmtyU3dLNkdWeUpMYVYtUEgxbVkxOFRlRA?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "汉图达完成过亿元A轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Q3lZQl9TNTNHeHppbUhrcS1oVWZXbHdZcjNENDJtSkZKTzFRSWdRNjFReU5XN3Y5NlFkV0M5TW5CVW5pYUFva3ZRbUdoMlZOZzE1UFFB?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "星网动力完成数千万天使轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711275"
+    },
+    {
+      "section": "funding",
+      "headline": "中科慧灵完成数千万元A3轮融资",
+      "source_name": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jeDIyY0lBNndidUdqNGs0YVA1R3BrcnJoRVNSZWhwZktFQ0ZHRWx1M2t0Q0xUdTNKd3JsVzRPMUtaTFZ0MFhuZWtnWU9YMmhZT193?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "天大智谱完成数千万元A轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05akxfUThQLS1zSTNOeThfYmJyZlllY2JYdHBIbE9vTXdWU1BkQnNCTzRreFhKc2F2ZFRnUW9HZDk2bnd3WjlTcktNUHNMaXNYc3I4?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "金飞盾科技完成千万级A轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42MmdLNGx2YWFmLVdzaktPcXc1X1AyZGJhNTBfQmM5ODdVZDVEUWhVTnEwZUcxaGJPVXh5T3FFbWVyc3dvRGVtSkFOaE9JNTRzNzNTc1d3?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "德壹连续完成三轮A轮系列融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tS1dmU3NWMTF1MWZ4YUc4VFJ5Smx5WEZfTUN4a1ZLa1d4eUt6UDZ6UDBKN0lYaHl0MWJRY3lFX3lOYW9PWi1NOFY4OEtma0ZtbWF1M1NR?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "方玄科技获千万级天使轮融资",
+      "source_name": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aR3llaTJ6ZUhTemxPcUJfekNMZnBxU2l4MVJzNkF0enotNV9McVdaSzdNRmZ4SGZqVlN5YUYwNEs3Mm9PYUhVUW1JVEE4b01sUVFjR2JB?oc=5"
+    },
+    {
+      "section": "funding",
+      "headline": "寰镁新材完成Pre-A轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711282"
+    },
+    {
+      "section": "funding",
+      "headline": "积硅电子完成战略投资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711291"
+    },
+    {
+      "section": "funding",
+      "headline": "智云工创科技完成天使轮融资",
+      "source_name": "IT桔子",
+      "url": "https://www.itjuzi.com/investevent/14711281"
+    },
+    {
+      "section": "macro",
+      "headline": "交易员预计到6月美联储将加息三次",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储纪要显示1月加息概率87%",
+      "source_name": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjcydElFeHgzR2VMdHAtN01jdlg5MUcycXdLNWQwTzR0bm9iZEJWQ09tdzM5VjYtSnd5RjlYemoxQWdpN1pzTmJHWVVaeTFtZjktalBxUk9zYjF4cVIwMldHbW1ia0JCOTBjWGdGOENBd0xBSFdpd1BFdjIzSW51M2VYMXdza2lnbnQtd3RYNnd1a2NHaTc5VnZ1VkFtemwwckpmaDVwSQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美联储暗示2027年继续加息",
+      "source_name": "Realtor.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdkNThLSzE3YkxfZ2N2Z28zSFg1ZmJMbWRUM1F6MF9EQ0pTenc5aVVYZXZVTDZ0SVYzOTYwLWVYTGZPSE15VDRoTGhFVnpPTHg1T3BwUUR2enFob2xkLU94cnIwaWxzMWd3UW9aMUJBZVpxN2ZmdVJ2cVR6RHB0aUJJTmpIM2dDTUVFZ0JNZFM2UGRu?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美元创十年来最佳年度表现",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普权衡重启对伊朗打击，油价飙升7%",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普拟对加拿大汽车加征35%关税",
+      "source_name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "2026年原油领涨大宗商品，贵金属重挫",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "印度债市创2022年来最差年度表现",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "印度卢比连续第九年下跌",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "富时100指数2026年涨超10%",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJQT1gwNHV4b1g4MzllbGlQUVlmb3VsZ0tHam1CVjFxOGhLR2d3UFVKN0pRWExrdnJnUW1KOWp4amhvNktMbmhVdUxvaGFad3dfX0FCZXFBazlLV3AzUUVYSmVGQlczaUg1cmhnVDNBTXJ5U1V5YjZRdmV4ZUtYUmktMlNNSHA3S0s1MTRaY1k0Rzl5ZjltVGZnajZQM1RrZmJyS2dadWRsZnVlZGZwN0lQZWhvcV9jY1N3?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "美国拟提高糖关税引发涨价担忧",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWFqUXhza3J1MzA5SXVTYXVRTkMzRTdzeE05MWRSQzAtYjlYTms2ZWRlOHJzSkFvQXBHcDJZQXkxb3RaYVV4bEdvZVZhZ1ZWRkRacFNjTWg1eEdwQVhxRVlUU1hac0p6dWNMeG9Td0FSaWNlNUFaQU9WX0t3WnpYZVlLUWJ2YzhuMlViYmJNMUF0Rno1c1JaQ20zRHhDbVhqVGcyQlB1Q0MtdmNCN19tUzluMzJfdk5mVGZ6TQ?oc=5"
+    },
+    {
+      "section": "macro",
+      "headline": "特朗普对古巴打击开启新篇章",
+      "source_name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "金融三法获表决通过 压缩制度套利空间",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVRXNVFtS2R3dEpxNFppSGhBWElqUGw0VjRTZ3dzXzFJZ2hJRm9sWldIVG00ZHoxVklzZGZvQ2dKeUhndk1GX3YzdGxOT3plWFYzV1F4VktsR3BycDh5ZWpiVElTLUZReG5mY0ZuV2pCYzl3dHUtYUFaTDdnMkVtRGtTWQ?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "新中国人民银行法完善中央银行制度",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3FsdVdqXzdoM3A1aE80dEQyYmVzczlTU3FyWUJ3TTg2UUctU3RvUVFtdURnMWxaRUF0SzFBVk9JaUJSQ1JPaUZlNUpxeEJOei0zYUxJa3k3bGJyQzIzdGpZVkRXY2taX25HcTMtdWNkcWtVd3hiYWxNNl81MW9EenR0WGxzd2ZNeU41bg?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "新版银监法新增数字与AI业务监管",
+      "source_name": "Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWm12N2F2c211MU1UVjFOQWRmN1NZLWJlZmJMSlJSSm5rYmxuWDAyOC1penJ3eE85OU4xMUo4WXRGTUkyWlB1Vm04d1lQQW1qOFlFWHp5NUpEM01ySy1GYlNB?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "金融监管总局发布保险资管公司监管评级办法",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEp5b3ZDbmZtMEZsMk95MW9VTmdVNTVsUWF2R3JldVhGSTI5TmkteDBOVVNRQ2F1ZVFQU2N0cUNZQ0tITERheDBWLXBSWVRUVUpsdmpEVU8weU9kYWxSWmhOR0NUY2Y3OTdjVHlZYldQMnIwMjItdXJYZ2NaMTZ3bEZWN1dXTXY0Ry1QVw?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "陆金所控股预亏最高197亿元",
+      "source_name": "Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dzNodWpQOVAwLUVuMGxySzZPRjQ4Qm1WOHhVUW1Fcjc4TXpveWQySlNCWm1saDd2Yk1CZ2pxeC1QZ1hoTHlTcklXU2h1ekhHR0t5TF9ROGZUdUo4TXZUNVVR?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "酒企入股山西银行 地方银行迎白酒资本",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0xNSDVhWFRwZmZ0MVI1cE5OVlRnNk5XNVBGNkN5N3Q1eF82SEI4Xzh1elpsOE1KbFFVbk56U3FpUjdRTGluQi13cnAyY0NTRUpTekNTbFFNcUMzZTlMSGdZUDY2QVljOEZJNGhJRnFvTGVqcFQ5SGhQd0dyNGE5dmNndUozTmhQa3Vzcg?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "15家机构拟投超600亿元 中资券商加速出海",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXBkQ2hEbUR0YUM2czRzYWsyWW9JZnBNSFBFZWRnRVVGTlBIOGxDZTZEYXJHNVBTNl9maFlrUWdZbFhMQ1pIS2JYNHQtaFRjMEFWZi1RVUFVclR0bmE1MVNmS3hXSTk3S3V1SVZDUnVPRm9zSzNTaDVlX1BFVTRkTFVRU2lVRDZUbHBqaA?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "44万亿保险资产告别规模竞赛",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTdFQTVoR0R5a3BSRVZkRkV5RFZrMldZSXo2RUdEUDl1bnRwQW4xb1ZkNERzX2VKRzR0MVNvUFpSbERTT2F1emJHaEJSVmhWZl9JSjVlSXJpYndMZ2FwUmRFRVUxZEVwaUpkb0VZYXZkMXdjQm42dE9aa0VwSGhxOVRuS2pDMzQwMm50Xw?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "A股年成交额突破550万亿元",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGxYeVhhQVNGcFJESUFINGY4N29JUl8xTk9rOXJ3MTN4MnhZQ3ctODhMVXJvdWlZV3lHWGJXZ3JBOTFkZjdleW4xVFdMaVloNTBhQWdGTG5YLThfRmJkanVtQnlJeU81cWgyNzVITnZLbHJtaGdaOV9PczIwRTN0TzdBdW9uUmo1MkNHRA?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "2026券商金融科技建设观察",
+      "source_name": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmtfSFZTMWRERS1GQTFlY1VFUnVVd2NhVDdONG1jTHNhUzdlcEZUQms1TUhrdFlTY0xyUk1DSVlXY3dxSHhaRFhjMmhwRng2a3VReUJOWnhyUDYxN0tDNUN2MTVscEppVXlleTZOVlVDUDNULWdadXRyMWlMSVc2emxmRGJySFVjT0UwSA?oc=5"
+    },
+    {
+      "section": "cn_finance",
+      "headline": "中国诚通推动基金投资等品牌优势转化",
+      "source_name": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yanFGWDFWTkNEVXQyLTFpcEFCTk1Kb3RXUi1ZVUFxWFM0VFhoMTJnclJfWDdTd2ZESVBvLWF5a1ZnS3dTV3VnNmlWcXk1T3BtOTZB?oc=5"
+    }
+  ]
+}
